@@ -1,0 +1,2735 @@
+{
+ "generated_at": "2026-12-18T06:41:12.133179+00:00",
+ "settings": {
+  "outlier_x": 5,
+  "window_days": 14
+ },
+ "youtube": {
+  "outliers": [
+   {
+    "id": "vvlsOSYhoQY",
+    "title": "Yeah... no wonder gen z isn't growing up.",
+    "published": "2026-12-15T17:00:19Z",
+    "age_days": 2.6,
+    "duration_min": 14.5,
+    "short": false,
+    "views": 289481,
+    "comments": 776,
+    "multiple": 5.08,
+    "views_per_day": 111339,
+    "url": "https://www.youtube.com/watch?v=vvlsOSYhoQY",
+    "subs_ratio": 7.89,
+    "channel": "Coal Hastings",
+    "handle": "@CoalHastings",
+    "subs": 36700,
+    "median_views": 57020.0,
+    "priority": true,
+    "thumb": "data/thumbs/yt-vvlsOSYhoQY.jpg"
+   },
+   {
+    "id": "dvdfU70Muso",
+    "title": "AI Hiring Has Completely BACKFIRED",
+    "published": "2026-12-16T02:22:06Z",
+    "age_days": 2.2,
+    "duration_min": 23.8,
+    "short": false,
+    "views": 1770886,
+    "comments": 2900,
+    "multiple": 3.37,
+    "views_per_day": 804948,
+    "url": "https://www.youtube.com/watch?v=dvdfU70Muso",
+    "subs_ratio": 5.07,
+    "channel": "Damon Cassidy",
+    "handle": "@DamonCassidy",
+    "subs": 349000,
+    "median_views": 525710.0,
+    "priority": true,
+    "thumb": "data/thumbs/yt-dvdfU70Muso.jpg"
+   },
+   {
+    "id": "ORZTdkPgfsw",
+    "title": "Progressives Have a 2028 Problem",
+    "published": "2026-12-14T16:15:10Z",
+    "age_days": 3.6,
+    "duration_min": 28.3,
+    "short": false,
+    "views": 230841,
+    "comments": 1261,
+    "multiple": 1.03,
+    "views_per_day": 64122,
+    "url": "https://www.youtube.com/watch?v=ORZTdkPgfsw",
+    "subs_ratio": 2.57,
+    "channel": "Aidan Hall",
+    "handle": "@aidan_hall",
+    "subs": 89700,
+    "median_views": 224500.0,
+    "priority": true,
+    "thumb": "data/thumbs/yt-ORZTdkPgfsw.jpg"
+   },
+   {
+    "id": "BHrY-Is0AhU",
+    "title": "The Democrats’ 2027 Master Plan",
+    "published": "2026-12-07T16:15:24Z",
+    "age_days": 10.6,
+    "duration_min": 28.3,
+    "short": false,
+    "views": 215465,
+    "comments": 549,
+    "multiple": 0.96,
+    "views_per_day": 20327,
+    "url": "https://www.youtube.com/watch?v=BHrY-Is0AhU",
+    "subs_ratio": 2.4,
+    "channel": "Aidan Hall",
+    "handle": "@aidan_hall",
+    "subs": 89700,
+    "median_views": 224500.0,
+    "priority": true,
+    "thumb": "data/thumbs/yt-BHrY-Is0AhU.jpg"
+   },
+   {
+    "id": "-MWJL81Npuc",
+    "title": "When you turn 30 they kill you",
+    "published": "2026-12-10T17:00:04Z",
+    "age_days": 7.6,
+    "duration_min": 20.2,
+    "short": false,
+    "views": 73459,
+    "comments": 217,
+    "multiple": 1.29,
+    "views_per_day": 9666,
+    "url": "https://www.youtube.com/watch?v=-MWJL81Npuc",
+    "subs_ratio": 2.0,
+    "channel": "Coal Hastings",
+    "handle": "@CoalHastings",
+    "subs": 36700,
+    "median_views": 57020.0,
+    "priority": true,
+    "thumb": "data/thumbs/yt--MWJL81Npuc.jpg"
+   },
+   {
+    "id": "qO6mF8dyjKk",
+    "title": "The WORST Types of Teachers",
+    "published": "2026-12-09T23:30:18Z",
+    "age_days": 8.3,
+    "duration_min": 8.0,
+    "short": false,
+    "views": 134122,
+    "comments": 293,
+    "multiple": 0.65,
+    "views_per_day": 16159,
+    "url": "https://www.youtube.com/watch?v=qO6mF8dyjKk",
+    "subs_ratio": 1.67,
+    "channel": "chulde",
+    "handle": "@chulde",
+    "subs": 80300,
+    "median_views": 207296.5,
+    "priority": true,
+    "thumb": "data/thumbs/yt-qO6mF8dyjKk.jpg"
+   },
+   {
+    "id": "IV6UHtfWikA",
+    "title": "I Found a Secret AI Infant Slop On Facebook",
+    "published": "2026-12-12T00:59:51Z",
+    "age_days": 6.2,
+    "duration_min": 8.1,
+    "short": false,
+    "views": 13959,
+    "comments": 82,
+    "multiple": 5.68,
+    "views_per_day": 2251,
+    "url": "https://www.youtube.com/watch?v=IV6UHtfWikA",
+    "subs_ratio": 1.26,
+    "channel": "Jack Deyzan ",
+    "handle": "@JackDeyzan",
+    "subs": 11100,
+    "median_views": 2456.0,
+    "priority": false,
+    "thumb": "data/thumbs/yt-IV6UHtfWikA.jpg"
+   }
+  ],
+  "channels": [
+   {
+    "handle": "@TheLouisZhao",
+    "title": "Louis Zhao",
+    "subs": 107000,
+    "median_views": 37992.0,
+    "fresh": [
+     {
+      "id": "juVLN5oYlCM",
+      "title": "The \"Losers\" of East Asia",
+      "published": "2026-12-11T01:07:23Z",
+      "age_days": 7.2,
+      "duration_min": 19.8,
+      "short": false,
+      "views": 153657,
+      "comments": 554,
+      "multiple": 4.04,
+      "views_per_day": 21341,
+      "url": "https://www.youtube.com/watch?v=juVLN5oYlCM",
+      "subs_ratio": 1.44
+     }
+    ]
+   },
+   {
+    "handle": "@wrong_trousers",
+    "title": "wrong trousers",
+    "subs": 149000,
+    "median_views": 313506.5,
+    "fresh": []
+   },
+   {
+    "handle": "@NewelOfKnowledge",
+    "title": "Newel of Knowledge ",
+    "subs": 740000,
+    "median_views": 115969.5,
+    "fresh": [
+     {
+      "id": "LzG4HZq3pic",
+      "title": "give me 21 minutes & i'll put a rocket of motivation up ur a*s",
+      "published": "2026-12-10T15:00:39Z",
+      "age_days": 7.7,
+      "duration_min": 21.7,
+      "short": false,
+      "views": 59573,
+      "comments": 125,
+      "multiple": 0.51,
+      "views_per_day": 7737,
+      "url": "https://www.youtube.com/watch?v=LzG4HZq3pic",
+      "subs_ratio": 0.08
+     }
+    ]
+   },
+   {
+    "handle": "@henrygreyearls",
+    "title": "Henry Grey Earls",
+    "subs": 315000,
+    "median_views": null,
+    "fresh": []
+   },
+   {
+    "handle": "@Ramboh",
+    "title": "Ramboh",
+    "subs": 136000,
+    "median_views": null,
+    "fresh": [
+     {
+      "id": "CvwZm8Nher8",
+      "title": "college dropout recording videos",
+      "published": "2026-12-17T07:41:57Z",
+      "age_days": 1.0,
+      "duration_min": 50.6,
+      "short": false,
+      "views": 1506,
+      "comments": 1,
+      "multiple": null,
+      "views_per_day": 1506,
+      "url": "https://www.youtube.com/watch?v=CvwZm8Nher8",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "0dP_Pm-XDqM",
+      "title": "Why Are Successful People So Materialistic?",
+      "published": "2026-12-15T21:17:29Z",
+      "age_days": 2.4,
+      "duration_min": 11.9,
+      "short": false,
+      "views": 41973,
+      "comments": 112,
+      "multiple": null,
+      "views_per_day": 17489,
+      "url": "https://www.youtube.com/watch?v=0dP_Pm-XDqM",
+      "subs_ratio": 0.31
+     },
+     {
+      "id": "6l6jjFR2ZOg",
+      "title": "how to be more retarded and rich",
+      "published": "2026-12-11T17:13:10Z",
+      "age_days": 6.6,
+      "duration_min": 9.4,
+      "short": false,
+      "views": 29702,
+      "comments": 146,
+      "multiple": null,
+      "views_per_day": 4500,
+      "url": "https://www.youtube.com/watch?v=6l6jjFR2ZOg",
+      "subs_ratio": 0.22
+     },
+     {
+      "id": "jvd9kl0U3vA",
+      "title": "college dropout recording videos",
+      "published": "2026-12-11T08:17:41Z",
+      "age_days": 6.9,
+      "duration_min": 58.7,
+      "short": false,
+      "views": 1842,
+      "comments": 0,
+      "multiple": null,
+      "views_per_day": 267,
+      "url": "https://www.youtube.com/watch?v=jvd9kl0U3vA",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "yH6STDYq8oo",
+      "title": "Why Do Asian People Hate Blacks?",
+      "published": "2026-12-08T17:48:42Z",
+      "age_days": 9.5,
+      "duration_min": 13.8,
+      "short": false,
+      "views": 75036,
+      "comments": 0,
+      "multiple": null,
+      "views_per_day": 7899,
+      "url": "https://www.youtube.com/watch?v=yH6STDYq8oo",
+      "subs_ratio": 0.55
+     },
+     {
+      "id": "5V8ljoqdrb8",
+      "title": "college dropout recording videos",
+      "published": "2026-12-08T07:37:27Z",
+      "age_days": 10.0,
+      "duration_min": 40.8,
+      "short": false,
+      "views": 2190,
+      "comments": 0,
+      "multiple": null,
+      "views_per_day": 219,
+      "url": "https://www.youtube.com/watch?v=5V8ljoqdrb8",
+      "subs_ratio": 0.02
+     },
+     {
+      "id": "za8KUP2xbMs",
+      "title": "college dropout recording videos",
+      "published": "2026-12-07T12:17:11Z",
+      "age_days": 10.8,
+      "duration_min": 81.8,
+      "short": false,
+      "views": 1917,
+      "comments": 0,
+      "multiple": null,
+      "views_per_day": 178,
+      "url": "https://www.youtube.com/watch?v=za8KUP2xbMs",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "xr9nqhLtIQM",
+      "title": "Why Marlon Is Secretly a Jewish Undercover Spy",
+      "published": "2026-12-06T20:41:57Z",
+      "age_days": 11.4,
+      "duration_min": 8.3,
+      "short": false,
+      "views": 39158,
+      "comments": 0,
+      "multiple": null,
+      "views_per_day": 3435,
+      "url": "https://www.youtube.com/watch?v=xr9nqhLtIQM",
+      "subs_ratio": 0.29
+     }
+    ]
+   },
+   {
+    "handle": "@JoeBartGames",
+    "title": "Joe Bart Games",
+    "subs": 2950000,
+    "median_views": 1372139.0,
+    "fresh": [
+     {
+      "id": "Qubya3m6nPs",
+      "title": "DOING STEROIDS AND SAVING TELEMUNDO [GTA VI Episode 7/9]",
+      "published": "2026-12-15T16:28:42Z",
+      "age_days": 2.6,
+      "duration_min": 282.3,
+      "short": false,
+      "views": 152568,
+      "comments": 144,
+      "multiple": 0.11,
+      "views_per_day": 58680,
+      "url": "https://www.youtube.com/watch?v=Qubya3m6nPs",
+      "subs_ratio": 0.05
+     },
+     {
+      "id": "MultE6Yiybg",
+      "title": "THE TREES ARE CHASING ME [Trees Hate You]",
+      "published": "2026-12-14T15:07:42Z",
+      "age_days": 3.6,
+      "duration_min": 70.2,
+      "short": false,
+      "views": 962752,
+      "comments": 572,
+      "multiple": 0.7,
+      "views_per_day": 267431,
+      "url": "https://www.youtube.com/watch?v=MultE6Yiybg",
+      "subs_ratio": 0.33
+     },
+     {
+      "id": "mov34jVk0co",
+      "title": "WE ARE ROBBING A BANK!? [GTA VI Episode 6/9]",
+      "published": "2026-12-13T13:26:08Z",
+      "age_days": 4.7,
+      "duration_min": 246.9,
+      "short": false,
+      "views": 183058,
+      "comments": 169,
+      "multiple": 0.13,
+      "views_per_day": 38949,
+      "url": "https://www.youtube.com/watch?v=mov34jVk0co",
+      "subs_ratio": 0.06
+     },
+     {
+      "id": "V6ke4R6KVMY",
+      "title": "Do What Suzy Says Or Die?!",
+      "published": "2026-12-12T16:35:33Z",
+      "age_days": 5.6,
+      "duration_min": 21.4,
+      "short": false,
+      "views": 1273071,
+      "comments": 712,
+      "multiple": 0.93,
+      "views_per_day": 227334,
+      "url": "https://www.youtube.com/watch?v=V6ke4R6KVMY",
+      "subs_ratio": 0.43
+     },
+     {
+      "id": "0XMPukWPDQk",
+      "title": "Moving From Drug Money To Jewelry Stores [GTA VI Ep. 5/8]",
+      "published": "2026-12-09T11:55:26Z",
+      "age_days": 8.8,
+      "duration_min": 266.2,
+      "short": false,
+      "views": 243210,
+      "comments": 209,
+      "multiple": 0.18,
+      "views_per_day": 27637,
+      "url": "https://www.youtube.com/watch?v=0XMPukWPDQk",
+      "subs_ratio": 0.08
+     },
+     {
+      "id": "hzD97L_BATM",
+      "title": "The Sandwich Is Watching Me… [Serve Or Die]",
+      "published": "2026-12-08T16:10:12Z",
+      "age_days": 9.6,
+      "duration_min": 61.7,
+      "short": false,
+      "views": 1697841,
+      "comments": 612,
+      "multiple": 1.24,
+      "views_per_day": 176858,
+      "url": "https://www.youtube.com/watch?v=hzD97L_BATM",
+      "subs_ratio": 0.58
+     },
+     {
+      "id": "pNBD5mxvQQk",
+      "title": "I Am NOT Boutta Summon A Demon! [Playable Archive]",
+      "published": "2026-12-07T15:21:39Z",
+      "age_days": 10.6,
+      "duration_min": 38.2,
+      "short": false,
+      "views": 816062,
+      "comments": 475,
+      "multiple": 0.59,
+      "views_per_day": 76987,
+      "url": "https://www.youtube.com/watch?v=pNBD5mxvQQk",
+      "subs_ratio": 0.28
+     },
+     {
+      "id": "H39Zoi39gAI",
+      "title": "GETTING RICH AND BUYING CARS [GTA VI Ep. 4]",
+      "published": "2026-12-06T14:44:57Z",
+      "age_days": 11.7,
+      "duration_min": 252.8,
+      "short": false,
+      "views": 637559,
+      "comments": 261,
+      "multiple": 0.46,
+      "views_per_day": 54492,
+      "url": "https://www.youtube.com/watch?v=H39Zoi39gAI",
+      "subs_ratio": 0.22
+     },
+     {
+      "id": "WHY3Sh_dvQ0",
+      "title": "The New Switch Sports Is UNBEARABLE",
+      "published": "2026-12-05T21:48:40Z",
+      "age_days": 12.4,
+      "duration_min": 56.5,
+      "short": false,
+      "views": 1858643,
+      "comments": 436,
+      "multiple": 1.35,
+      "views_per_day": 149891,
+      "url": "https://www.youtube.com/watch?v=WHY3Sh_dvQ0",
+      "subs_ratio": 0.63
+     }
+    ]
+   },
+   {
+    "handle": "@James____Edward",
+    "title": "James Edward",
+    "subs": 1410000,
+    "median_views": 70291,
+    "fresh": []
+   },
+   {
+    "handle": "@aidan_hall",
+    "title": "Aidan Hall",
+    "subs": 89700,
+    "median_views": 224500.0,
+    "fresh": [
+     {
+      "id": "ORZTdkPgfsw",
+      "title": "Progressives Have a 2028 Problem",
+      "published": "2026-12-14T16:15:10Z",
+      "age_days": 3.6,
+      "duration_min": 28.3,
+      "short": false,
+      "views": 230841,
+      "comments": 1261,
+      "multiple": 1.03,
+      "views_per_day": 64122,
+      "url": "https://www.youtube.com/watch?v=ORZTdkPgfsw",
+      "subs_ratio": 2.57
+     },
+     {
+      "id": "BHrY-Is0AhU",
+      "title": "The Democrats’ 2027 Master Plan",
+      "published": "2026-12-07T16:15:24Z",
+      "age_days": 10.6,
+      "duration_min": 28.3,
+      "short": false,
+      "views": 215465,
+      "comments": 549,
+      "multiple": 0.96,
+      "views_per_day": 20327,
+      "url": "https://www.youtube.com/watch?v=BHrY-Is0AhU",
+      "subs_ratio": 2.4
+     }
+    ]
+   },
+   {
+    "handle": "@Eternalised",
+    "title": "Eternalised",
+    "subs": 1100000,
+    "median_views": null,
+    "fresh": []
+   },
+   {
+    "handle": "@henryposton",
+    "title": "Henry Poston",
+    "subs": 372000,
+    "median_views": null,
+    "fresh": [
+     {
+      "id": "Orq2H5iP4sQ",
+      "title": "W eats W location W vibes 🏔️ Live EVERY Day 👀 World's #1 Colorblind Streamer 😵‍💫 Goat Coffinboarder!",
+      "published": "2026-12-17T22:21:29Z",
+      "age_days": 0.3,
+      "duration_min": 118.5,
+      "short": false,
+      "views": 4527,
+      "comments": 7,
+      "multiple": null,
+      "views_per_day": 9054,
+      "url": "https://www.youtube.com/watch?v=Orq2H5iP4sQ",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "NSvhvuiysbs",
+      "title": "Stop explaining their behavior through your own heart",
+      "published": "2026-12-17T08:29:16Z",
+      "age_days": 0.9,
+      "duration_min": 32.2,
+      "short": false,
+      "views": 4698,
+      "comments": 30,
+      "multiple": null,
+      "views_per_day": 5220,
+      "url": "https://www.youtube.com/watch?v=NSvhvuiysbs",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "7_gYit3DFn0",
+      "title": "GOAT COFFINBOARDER 🐐 Best Colorblind Streamer 🔥 Live everyday! 👀 Peak Vibes 🏔️ #1 YT Community 💯",
+      "published": "2026-12-17T01:10:17Z",
+      "age_days": 1.2,
+      "duration_min": 154.9,
+      "short": false,
+      "views": 3693,
+      "comments": 8,
+      "multiple": null,
+      "views_per_day": 3078,
+      "url": "https://www.youtube.com/watch?v=7_gYit3DFn0",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "RcdGs1EJtjk",
+      "title": "Stop borrowing pain from tomorrow",
+      "published": "2026-12-16T08:03:08Z",
+      "age_days": 1.9,
+      "duration_min": 33.2,
+      "short": false,
+      "views": 2936,
+      "comments": 15,
+      "multiple": null,
+      "views_per_day": 1545,
+      "url": "https://www.youtube.com/watch?v=RcdGs1EJtjk",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "bvSx134I2HY",
+      "title": "World's Only Daily IRL Streamer 👀 My Car Died Today 😵 W eats W vibes W views 😍 New longform posted!",
+      "published": "2026-12-16T01:56:03Z",
+      "age_days": 2.2,
+      "duration_min": 141.7,
+      "short": false,
+      "views": 3903,
+      "comments": 5,
+      "multiple": null,
+      "views_per_day": 1774,
+      "url": "https://www.youtube.com/watch?v=bvSx134I2HY",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "DHdnyA-S7ig",
+      "title": "Your worst pain reveals how good normal feels",
+      "published": "2026-12-15T08:18:43Z",
+      "age_days": 2.9,
+      "duration_min": 28.8,
+      "short": false,
+      "views": 2938,
+      "comments": 15,
+      "multiple": null,
+      "views_per_day": 1013,
+      "url": "https://www.youtube.com/watch?v=DHdnyA-S7ig",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "n7txWJwX6D4",
+      "title": "GOAT Coffinboarder 🐐 YouTube's Only Daily IRL Streamer 👀 PEAK VIBES 🏔️ Better Location 😍",
+      "published": "2026-12-15T01:27:26Z",
+      "age_days": 3.2,
+      "duration_min": 161.5,
+      "short": false,
+      "views": 4243,
+      "comments": 3,
+      "multiple": null,
+      "views_per_day": 1326,
+      "url": "https://www.youtube.com/watch?v=n7txWJwX6D4",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "jFNT4E9Aj3A",
+      "title": "WORLD'S ONLY DAILY IRL STREAMER 🐐 Below Freezing 🥶 Peak vibes, location, & community 🌎 New Longform",
+      "published": "2026-12-14T14:02:19Z",
+      "age_days": 3.7,
+      "duration_min": 114.5,
+      "short": false,
+      "views": 4227,
+      "comments": 5,
+      "multiple": null,
+      "views_per_day": 1142,
+      "url": "https://www.youtube.com/watch?v=jFNT4E9Aj3A",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "IRGc4IzXYTE",
+      "title": "WORLD'S ONLY DAILY IRL STREAMER 🐐 Below Freezing 🥶 Peak vibes, location, & community 🌎 New Longform",
+      "published": "2026-12-14T11:03:59Z",
+      "age_days": 3.8,
+      "duration_min": 33.9,
+      "short": false,
+      "views": 2105,
+      "comments": 3,
+      "multiple": null,
+      "views_per_day": 554,
+      "url": "https://www.youtube.com/watch?v=IRGc4IzXYTE",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "Ewprl7-eGss",
+      "title": "Everything you lose by being real is fake",
+      "published": "2026-12-14T08:05:47Z",
+      "age_days": 3.9,
+      "duration_min": 34.6,
+      "short": false,
+      "views": 8679,
+      "comments": 18,
+      "multiple": null,
+      "views_per_day": 2225,
+      "url": "https://www.youtube.com/watch?v=Ewprl7-eGss",
+      "subs_ratio": 0.02
+     },
+     {
+      "id": "o1QrIyTbCFE",
+      "title": "If everyone likes you, you’re doing something wrong",
+      "published": "2026-12-13T08:07:35Z",
+      "age_days": 4.9,
+      "duration_min": 34.6,
+      "short": false,
+      "views": 5518,
+      "comments": 32,
+      "multiple": null,
+      "views_per_day": 1126,
+      "url": "https://www.youtube.com/watch?v=o1QrIyTbCFE",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "V9nmS9dcVE8",
+      "title": "Live Before The Sun 🌞 World's ONLY Daily IRL Streamer! 🔥 PEAK VIBES 🌎 GOAT Coffinboarder 🐐",
+      "published": "2026-12-13T03:39:20Z",
+      "age_days": 5.1,
+      "duration_min": 77.3,
+      "short": false,
+      "views": 2688,
+      "comments": 7,
+      "multiple": null,
+      "views_per_day": 527,
+      "url": "https://www.youtube.com/watch?v=V9nmS9dcVE8",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "JWrJjmbIuts",
+      "title": "PEAK IRL STREAM 🏔️ Live Everyday Of My Life 💯 2nd Stream Today 🫪 New Longform Everyday !!",
+      "published": "2026-12-13T01:55:43Z",
+      "age_days": 5.2,
+      "duration_min": 139.7,
+      "short": false,
+      "views": 5072,
+      "comments": 8,
+      "multiple": null,
+      "views_per_day": 975,
+      "url": "https://www.youtube.com/watch?v=JWrJjmbIuts",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "oEA6EGh3RNs",
+      "title": "Third broken board this week :( if my last one brakes i'm retiring ✌️",
+      "published": "2026-12-12T13:21:28Z",
+      "age_days": 5.7,
+      "duration_min": 70.4,
+      "short": false,
+      "views": 4147,
+      "comments": 6,
+      "multiple": null,
+      "views_per_day": 728,
+      "url": "https://www.youtube.com/watch?v=oEA6EGh3RNs",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "Owrz91Tro6k",
+      "title": "Third broken board this week :( if my last one brakes i'm retiring ✌️",
+      "published": "2026-12-12T11:30:25Z",
+      "age_days": 5.8,
+      "duration_min": 32.6,
+      "short": false,
+      "views": 4118,
+      "comments": 3,
+      "multiple": null,
+      "views_per_day": 710,
+      "url": "https://www.youtube.com/watch?v=Owrz91Tro6k",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "NheZ0qcNCHA",
+      "title": "If 2026 didn’t teach you this, 2027 will.",
+      "published": "2026-12-12T08:10:05Z",
+      "age_days": 5.9,
+      "duration_min": 23.1,
+      "short": false,
+      "views": 2885,
+      "comments": 9,
+      "multiple": null,
+      "views_per_day": 489,
+      "url": "https://www.youtube.com/watch?v=NheZ0qcNCHA",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "gZ8fOICSYmo",
+      "title": "Third broken board this week :( if my last one brakes i'm retiring ✌️",
+      "published": "2026-12-11T23:51:41Z",
+      "age_days": 6.3,
+      "duration_min": 16.1,
+      "short": false,
+      "views": 1773,
+      "comments": 20,
+      "multiple": null,
+      "views_per_day": 281,
+      "url": "https://www.youtube.com/watch?v=gZ8fOICSYmo",
+      "subs_ratio": 0.0
+     },
+     {
+      "id": "QtCyfnxXmBM",
+      "title": "Somebody is going to love the parts of you they made you hate",
+      "published": "2026-12-11T08:04:25Z",
+      "age_days": 6.9,
+      "duration_min": 22.3,
+      "short": false,
+      "views": 7287,
+      "comments": 34,
+      "multiple": null,
+      "views_per_day": 1056,
+      "url": "https://www.youtube.com/watch?v=QtCyfnxXmBM",
+      "subs_ratio": 0.02
+     },
+     {
+      "id": "xDhBCpA3xZs",
+      "title": "#1 IRL STREAM 🔥 Live Every Day Of My Life 🐐 Even On Hard Days 💯 Best YT Community! 🌎",
+      "published": "2026-12-11T01:37:27Z",
+      "age_days": 7.2,
+      "duration_min": 156.8,
+      "short": false,
+      "views": 4578,
+      "comments": 10,
+      "multiple": null,
+      "views_per_day": 636,
+      "url": "https://www.youtube.com/watch?v=xDhBCpA3xZs",
+      "subs_ratio": 0.01
+     }
+    ]
+   },
+   {
+    "handle": "@Sehnend.",
+    "title": "Sehnend",
+    "subs": 372000,
+    "median_views": 19701.5,
+    "fresh": [
+     {
+      "id": "whFLSohwlhM",
+      "title": "The Universe Is Plotting Something Beautiful for YOU",
+      "published": "2026-12-17T20:10:55Z",
+      "age_days": 0.4,
+      "duration_min": 11.5,
+      "short": false,
+      "views": 7573,
+      "comments": 11,
+      "multiple": 0.38,
+      "views_per_day": 15146,
+      "url": "https://www.youtube.com/watch?v=whFLSohwlhM",
+      "subs_ratio": 0.02
+     },
+     {
+      "id": "N7J7aO6YIYI",
+      "title": "Become So Abundant That Chasing Feels Ridiculous",
+      "published": "2026-12-15T21:00:17Z",
+      "age_days": 2.4,
+      "duration_min": 15.2,
+      "short": false,
+      "views": 18240,
+      "comments": 13,
+      "multiple": 0.93,
+      "views_per_day": 7600,
+      "url": "https://www.youtube.com/watch?v=N7J7aO6YIYI",
+      "subs_ratio": 0.05
+     },
+     {
+      "id": "LgSOREEOjLU",
+      "title": "Please Stop Letting Reality Tell You What’s Possible",
+      "published": "2026-12-13T18:10:36Z",
+      "age_days": 4.5,
+      "duration_min": 14.0,
+      "short": false,
+      "views": 23978,
+      "comments": 63,
+      "multiple": 1.22,
+      "views_per_day": 5328,
+      "url": "https://www.youtube.com/watch?v=LgSOREEOjLU",
+      "subs_ratio": 0.06
+     },
+     {
+      "id": "8TkKfIdxha4",
+      "title": "Escape the Collective Frequency and Enter a Reality of Your Own",
+      "published": "2026-12-11T20:42:27Z",
+      "age_days": 6.4,
+      "duration_min": 11.1,
+      "short": false,
+      "views": 14775,
+      "comments": 19,
+      "multiple": 0.75,
+      "views_per_day": 2309,
+      "url": "https://www.youtube.com/watch?v=8TkKfIdxha4",
+      "subs_ratio": 0.04
+     },
+     {
+      "id": "sUoY0erxJQE",
+      "title": "How to Speak to Your Subconscious So It Obeys You",
+      "published": "2026-12-09T17:20:16Z",
+      "age_days": 8.6,
+      "duration_min": 11.0,
+      "short": false,
+      "views": 73613,
+      "comments": 45,
+      "multiple": 3.74,
+      "views_per_day": 8560,
+      "url": "https://www.youtube.com/watch?v=sUoY0erxJQE",
+      "subs_ratio": 0.2
+     },
+     {
+      "id": "wAzoJ7-LVBM",
+      "title": "Stop Romanticizing The Person You Could Be",
+      "published": "2026-12-07T21:11:40Z",
+      "age_days": 10.4,
+      "duration_min": 17.0,
+      "short": false,
+      "views": 9549,
+      "comments": 17,
+      "multiple": 0.48,
+      "views_per_day": 918,
+      "url": "https://www.youtube.com/watch?v=wAzoJ7-LVBM",
+      "subs_ratio": 0.03
+     },
+     {
+      "id": "ZKGUHuD8JXU",
+      "title": "You Decide What Is Real Now",
+      "published": "2026-12-05T20:45:23Z",
+      "age_days": 12.4,
+      "duration_min": 15.0,
+      "short": false,
+      "views": 23670,
+      "comments": 66,
+      "multiple": 1.2,
+      "views_per_day": 1909,
+      "url": "https://www.youtube.com/watch?v=ZKGUHuD8JXU",
+      "subs_ratio": 0.06
+     }
+    ]
+   },
+   {
+    "handle": "@ApertureThinking",
+    "title": "Aperture",
+    "subs": 2730000,
+    "median_views": 174732,
+    "fresh": [
+     {
+      "id": "6T3TgXPTL6I",
+      "title": "Everything We Don't Know About the Laws of Physics",
+      "published": "2026-12-16T21:58:23Z",
+      "age_days": 1.4,
+      "duration_min": 230.4,
+      "short": false,
+      "views": 82647,
+      "comments": 40,
+      "multiple": 0.47,
+      "views_per_day": 59034,
+      "url": "https://www.youtube.com/watch?v=6T3TgXPTL6I",
+      "subs_ratio": 0.03
+     },
+     {
+      "id": "S0lYNtgjmAA",
+      "title": "The Most Terrifying Thought Experiment About Superintelligence",
+      "published": "2026-12-13T17:00:12Z",
+      "age_days": 4.6,
+      "duration_min": 28.0,
+      "short": false,
+      "views": 78058,
+      "comments": 166,
+      "multiple": 0.45,
+      "views_per_day": 16969,
+      "url": "https://www.youtube.com/watch?v=S0lYNtgjmAA",
+      "subs_ratio": 0.03
+     },
+     {
+      "id": "kUCGKeVg4BA",
+      "title": "What If Your Entire Life Is A Lie?",
+      "published": "2026-12-11T08:23:56Z",
+      "age_days": 6.9,
+      "duration_min": 181.4,
+      "short": false,
+      "views": 80775,
+      "comments": 39,
+      "multiple": 0.46,
+      "views_per_day": 11707,
+      "url": "https://www.youtube.com/watch?v=kUCGKeVg4BA",
+      "subs_ratio": 0.03
+     },
+     {
+      "id": "HcLdiEkMkMA",
+      "title": "The Terrifying Reality of Digital Immortality",
+      "published": "2026-12-06T17:00:29Z",
+      "age_days": 11.6,
+      "duration_min": 31.2,
+      "short": false,
+      "views": 99737,
+      "comments": 166,
+      "multiple": 0.57,
+      "views_per_day": 8598,
+      "url": "https://www.youtube.com/watch?v=HcLdiEkMkMA",
+      "subs_ratio": 0.04
+     }
+    ]
+   },
+   {
+    "handle": "@TheGrowthParadoxYT",
+    "title": "The Growth Paradox",
+    "subs": 292000,
+    "median_views": 13106.0,
+    "fresh": [
+     {
+      "id": "wp558k9P83w",
+      "title": "Be a Rare Man",
+      "published": "2026-12-15T12:00:30Z",
+      "age_days": 2.8,
+      "duration_min": 37.5,
+      "short": false,
+      "views": 9397,
+      "comments": 15,
+      "multiple": 0.72,
+      "views_per_day": 3356,
+      "url": "https://www.youtube.com/watch?v=wp558k9P83w",
+      "subs_ratio": 0.03
+     },
+     {
+      "id": "Nl2SE5fqQyI",
+      "title": "Greatness Is Lonely.",
+      "published": "2026-12-13T11:09:45Z",
+      "age_days": 4.8,
+      "duration_min": 37.8,
+      "short": false,
+      "views": 9216,
+      "comments": 15,
+      "multiple": 0.7,
+      "views_per_day": 1920,
+      "url": "https://www.youtube.com/watch?v=Nl2SE5fqQyI",
+      "subs_ratio": 0.03
+     },
+     {
+      "id": "sP_0IqWL_Do",
+      "title": "Lock In For 2027",
+      "published": "2026-12-11T11:29:45Z",
+      "age_days": 6.8,
+      "duration_min": 37.5,
+      "short": false,
+      "views": 11121,
+      "comments": 15,
+      "multiple": 0.85,
+      "views_per_day": 1635,
+      "url": "https://www.youtube.com/watch?v=sP_0IqWL_Do",
+      "subs_ratio": 0.04
+     },
+     {
+      "id": "yHRU2yMcfUQ",
+      "title": "OUTWORK YOUR EMOTIONS",
+      "published": "2026-12-09T11:35:07Z",
+      "age_days": 8.8,
+      "duration_min": 37.5,
+      "short": false,
+      "views": 13541,
+      "comments": 15,
+      "multiple": 1.03,
+      "views_per_day": 1539,
+      "url": "https://www.youtube.com/watch?v=yHRU2yMcfUQ",
+      "subs_ratio": 0.05
+     },
+     {
+      "id": "xCrQoq9wr5I",
+      "title": "The Art of Self Mastery",
+      "published": "2026-12-07T11:55:58Z",
+      "age_days": 10.8,
+      "duration_min": 38.9,
+      "short": false,
+      "views": 8207,
+      "comments": 23,
+      "multiple": 0.63,
+      "views_per_day": 760,
+      "url": "https://www.youtube.com/watch?v=xCrQoq9wr5I",
+      "subs_ratio": 0.03
+     },
+     {
+      "id": "dm9fdoQE_o4",
+      "title": "The 2027 Mindset",
+      "published": "2026-12-05T12:43:07Z",
+      "age_days": 12.7,
+      "duration_min": 34.5,
+      "short": false,
+      "views": 27962,
+      "comments": 35,
+      "multiple": 2.13,
+      "views_per_day": 2202,
+      "url": "https://www.youtube.com/watch?v=dm9fdoQE_o4",
+      "subs_ratio": 0.1
+     }
+    ]
+   },
+   {
+    "handle": "@Fireship",
+    "title": "Fireship",
+    "subs": 4360000,
+    "median_views": 1930658.5,
+    "fresh": [
+     {
+      "id": "gDui2Yjezmo",
+      "title": "Jensen's worst month just got even worse...",
+      "published": "2026-12-16T21:15:00Z",
+      "age_days": 1.4,
+      "duration_min": 5.6,
+      "short": false,
+      "views": 1479095,
+      "comments": 997,
+      "multiple": 0.77,
+      "views_per_day": 1056496,
+      "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+      "subs_ratio": 0.34
+     },
+     {
+      "id": "kQf7sUyjQ_o",
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "published": "2026-12-14T17:44:23Z",
+      "age_days": 3.5,
+      "duration_min": 5.7,
+      "short": false,
+      "views": 2266059,
+      "comments": 1506,
+      "multiple": 1.17,
+      "views_per_day": 647445,
+      "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+      "subs_ratio": 0.52
+     },
+     {
+      "id": "JQ9DVTD6fGw",
+      "title": "The company that guards your secrets just lost its own...",
+      "published": "2026-12-11T18:08:20Z",
+      "age_days": 6.5,
+      "duration_min": 5.0,
+      "short": false,
+      "views": 1674566,
+      "comments": 615,
+      "multiple": 0.87,
+      "views_per_day": 257626,
+      "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
+      "subs_ratio": 0.38
+     },
+     {
+      "id": "UiZvk0CbId4",
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "published": "2026-12-09T22:22:11Z",
+      "age_days": 8.3,
+      "duration_min": 5.1,
+      "short": false,
+      "views": 1338504,
+      "comments": 889,
+      "multiple": 0.69,
+      "views_per_day": 161266,
+      "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "subs_ratio": 0.31
+     },
+     {
+      "id": "ICptdNWO4S0",
+      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+      "published": "2026-12-07T20:21:17Z",
+      "age_days": 10.4,
+      "duration_min": 6.3,
+      "short": false,
+      "views": 1218195,
+      "comments": 1012,
+      "multiple": 0.63,
+      "views_per_day": 117134,
+      "url": "https://www.youtube.com/watch?v=ICptdNWO4S0",
+      "subs_ratio": 0.28
+     },
+     {
+      "id": "jB7dhzsucMs",
+      "title": "I tried Amazon's new open-weight model... can it beat China?",
+      "published": "2026-12-04T16:48:06Z",
+      "age_days": 13.6,
+      "duration_min": 5.8,
+      "short": false,
+      "views": 1434711,
+      "comments": 759,
+      "multiple": 0.74,
+      "views_per_day": 105493,
+      "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
+      "subs_ratio": 0.33
+     }
+    ]
+   },
+   {
+    "handle": "@_jared",
+    "title": "Jared Henderson",
+    "subs": 792000,
+    "median_views": 312845.5,
+    "fresh": [
+     {
+      "id": "U-QfQhowqeo",
+      "title": "The Best Books I Read in 2026",
+      "published": "2026-12-13T19:10:37Z",
+      "age_days": 4.5,
+      "duration_min": 36.7,
+      "short": false,
+      "views": 200471,
+      "comments": 171,
+      "multiple": 0.64,
+      "views_per_day": 44549,
+      "url": "https://www.youtube.com/watch?v=U-QfQhowqeo",
+      "subs_ratio": 0.25
+     }
+    ]
+   },
+   {
+    "handle": "@killcornn",
+    "title": "killcorn",
+    "subs": 173,
+    "median_views": null,
+    "fresh": []
+   },
+   {
+    "handle": "@thegrimnetwork",
+    "title": "THE GRIM",
+    "subs": 1590000,
+    "median_views": 331278,
+    "fresh": [
+     {
+      "id": "LjI5pO3zigo",
+      "title": "22 Affirmations to protect your family 2026-2030",
+      "published": "2026-12-07T18:00:06Z",
+      "age_days": 10.5,
+      "duration_min": 7.3,
+      "short": false,
+      "views": 80941,
+      "comments": 129,
+      "multiple": 0.24,
+      "views_per_day": 7709,
+      "url": "https://www.youtube.com/watch?v=LjI5pO3zigo",
+      "subs_ratio": 0.05
+     }
+    ]
+   },
+   {
+    "handle": "@jeonxshook",
+    "title": "Fin",
+    "subs": 8570,
+    "median_views": 140856.5,
+    "fresh": []
+   },
+   {
+    "handle": "@Emanuelsonofjohn",
+    "title": "son0fjohn",
+    "subs": 29300,
+    "median_views": 2309.0,
+    "fresh": []
+   },
+   {
+    "handle": "@StudioPractice1",
+    "title": "Studio Practice",
+    "subs": 47400,
+    "median_views": 8029.0,
+    "fresh": []
+   },
+   {
+    "handle": "@AngeloSomers",
+    "title": "Angelo",
+    "subs": 86000,
+    "median_views": 34792.0,
+    "fresh": []
+   },
+   {
+    "handle": "@TAEETIMEE",
+    "title": "TAEETIMEE",
+    "subs": 349000,
+    "median_views": null,
+    "fresh": []
+   },
+   {
+    "handle": "@gerbertjohnson",
+    "title": "Gerbert Johnson",
+    "subs": 401000,
+    "median_views": 373029.0,
+    "fresh": []
+   },
+   {
+    "handle": "@OzymandiasV2",
+    "title": "OzymandiasV2",
+    "subs": 40000,
+    "median_views": 15904.0,
+    "fresh": [
+     {
+      "id": "CbE_9xtZCdA",
+      "title": "A BRUTALLY Honest Guide to Content Creation",
+      "published": "2026-12-11T19:01:36Z",
+      "age_days": 6.5,
+      "duration_min": 8.3,
+      "short": false,
+      "views": 1792,
+      "comments": 13,
+      "multiple": 0.11,
+      "views_per_day": 276,
+      "url": "https://www.youtube.com/watch?v=CbE_9xtZCdA",
+      "subs_ratio": 0.04
+     }
+    ]
+   },
+   {
+    "handle": "@modernideastv",
+    "title": "Modern Ideas",
+    "subs": 325000,
+    "median_views": 155644,
+    "fresh": []
+   },
+   {
+    "handle": "@nathanieldrew",
+    "title": "Nathaniel Drew",
+    "subs": 1770000,
+    "median_views": 154533.0,
+    "fresh": []
+   },
+   {
+    "handle": "@The.AncientKing",
+    "title": "The Ancient King",
+    "subs": 17000,
+    "median_views": 1266.0,
+    "fresh": []
+   },
+   {
+    "handle": "@CoalHastings",
+    "title": "Coal Hastings",
+    "subs": 36700,
+    "median_views": 57020.0,
+    "fresh": [
+     {
+      "id": "vvlsOSYhoQY",
+      "title": "Yeah... no wonder gen z isn't growing up.",
+      "published": "2026-12-15T17:00:19Z",
+      "age_days": 2.6,
+      "duration_min": 14.5,
+      "short": false,
+      "views": 289481,
+      "comments": 776,
+      "multiple": 5.08,
+      "views_per_day": 111339,
+      "url": "https://www.youtube.com/watch?v=vvlsOSYhoQY",
+      "subs_ratio": 7.89
+     },
+     {
+      "id": "-MWJL81Npuc",
+      "title": "When you turn 30 they kill you",
+      "published": "2026-12-10T17:00:04Z",
+      "age_days": 7.6,
+      "duration_min": 20.2,
+      "short": false,
+      "views": 73459,
+      "comments": 217,
+      "multiple": 1.29,
+      "views_per_day": 9666,
+      "url": "https://www.youtube.com/watch?v=-MWJL81Npuc",
+      "subs_ratio": 2.0
+     }
+    ]
+   },
+   {
+    "handle": "@TyFrom99",
+    "title": "TyFrom99",
+    "subs": 120000,
+    "median_views": 874254,
+    "fresh": []
+   },
+   {
+    "handle": "@academyofideas",
+    "title": "Academy of Ideas",
+    "subs": 2040000,
+    "median_views": 79244.5,
+    "fresh": [
+     {
+      "id": "gFeaoG1J91c",
+      "title": "Carl Jung and the Hidden Power of Introverts",
+      "published": "2026-12-12T16:57:42Z",
+      "age_days": 5.6,
+      "duration_min": 13.4,
+      "short": false,
+      "views": 76430,
+      "comments": 165,
+      "multiple": 0.96,
+      "views_per_day": 13648,
+      "url": "https://www.youtube.com/watch?v=gFeaoG1J91c",
+      "subs_ratio": 0.04
+     }
+    ]
+   },
+   {
+    "handle": "@clarkelieson",
+    "title": "Clark Elieson",
+    "subs": 369000,
+    "median_views": 1557648.0,
+    "fresh": []
+   },
+   {
+    "handle": "@oddgog",
+    "title": "OddGog",
+    "subs": 27900,
+    "median_views": 6497.5,
+    "fresh": []
+   },
+   {
+    "handle": "@benhoerman",
+    "title": "Ben Hoerman",
+    "subs": 105000,
+    "median_views": 49625,
+    "fresh": [
+     {
+      "id": "tyCKjfcVsQs",
+      "title": "German Schizophrenia",
+      "published": "2026-12-11T12:21:52Z",
+      "age_days": 6.8,
+      "duration_min": 152.7,
+      "short": false,
+      "views": 105201,
+      "comments": 653,
+      "multiple": 2.12,
+      "views_per_day": 15471,
+      "url": "https://www.youtube.com/watch?v=tyCKjfcVsQs",
+      "subs_ratio": 1.0
+     }
+    ]
+   },
+   {
+    "handle": "@Shawn.Grenier",
+    "title": "Shawn Grenier | The Canvas",
+    "subs": 580000,
+    "median_views": 27060.0,
+    "fresh": []
+   },
+   {
+    "handle": "@BeyondBeing11",
+    "title": "BeyondBeing",
+    "subs": 114000,
+    "median_views": null,
+    "fresh": []
+   },
+   {
+    "handle": "@betterideas",
+    "title": "Better Ideas",
+    "subs": 3040000,
+    "median_views": 276264.0,
+    "fresh": [
+     {
+      "id": "PSIhXSss4rc",
+      "title": "The self improvement lie you probably believe",
+      "published": "2026-12-07T13:00:15Z",
+      "age_days": 10.7,
+      "duration_min": 17.6,
+      "short": false,
+      "views": 123027,
+      "comments": 213,
+      "multiple": 0.45,
+      "views_per_day": 11498,
+      "url": "https://www.youtube.com/watch?v=PSIhXSss4rc",
+      "subs_ratio": 0.04
+     }
+    ]
+   },
+   {
+    "handle": "@JackDeyzan",
+    "title": "Jack Deyzan ",
+    "subs": 11100,
+    "median_views": 2456.0,
+    "fresh": [
+     {
+      "id": "IV6UHtfWikA",
+      "title": "I Found a Secret AI Infant Slop On Facebook",
+      "published": "2026-12-12T00:59:51Z",
+      "age_days": 6.2,
+      "duration_min": 8.1,
+      "short": false,
+      "views": 13959,
+      "comments": 82,
+      "multiple": 5.68,
+      "views_per_day": 2251,
+      "url": "https://www.youtube.com/watch?v=IV6UHtfWikA",
+      "subs_ratio": 1.26
+     }
+    ]
+   },
+   {
+    "handle": "@JamesJani",
+    "title": "James Jani",
+    "subs": 2220000,
+    "median_views": 1749551.0,
+    "fresh": []
+   },
+   {
+    "handle": "@Zendicay",
+    "title": "Zendicay",
+    "subs": 50200,
+    "median_views": 14958.5,
+    "fresh": []
+   },
+   {
+    "handle": "@Timofey41",
+    "title": "Timofey",
+    "subs": 193000,
+    "median_views": 1219.5,
+    "fresh": [
+     {
+      "id": "Bbi7lIspLHs",
+      "title": "how to make your business impossible to ignore on youtube (my 4M+ view framework)",
+      "published": "2026-12-17T00:03:37Z",
+      "age_days": 1.3,
+      "duration_min": 8.6,
+      "short": false,
+      "views": 693,
+      "comments": 1,
+      "multiple": 0.57,
+      "views_per_day": 533,
+      "url": "https://www.youtube.com/watch?v=Bbi7lIspLHs",
+      "subs_ratio": 0.0
+     },
+     {
+      "id": "Z65y6nz9DIE",
+      "title": "how to run an online business and have a life (crazy concept)",
+      "published": "2026-12-15T21:00:31Z",
+      "age_days": 2.4,
+      "duration_min": 11.8,
+      "short": false,
+      "views": 941,
+      "comments": 1,
+      "multiple": 0.77,
+      "views_per_day": 392,
+      "url": "https://www.youtube.com/watch?v=Z65y6nz9DIE",
+      "subs_ratio": 0.0
+     },
+     {
+      "id": "r9BdvZ4q2Ck",
+      "title": "how i built an online business with 192,287 subscribers without living online",
+      "published": "2026-12-14T20:39:24Z",
+      "age_days": 3.4,
+      "duration_min": 11.5,
+      "short": false,
+      "views": 1059,
+      "comments": 2,
+      "multiple": 0.87,
+      "views_per_day": 311,
+      "url": "https://www.youtube.com/watch?v=r9BdvZ4q2Ck",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "Jwc3JNo68xc",
+      "title": "how to grow your business without prompting your life away",
+      "published": "2026-12-13T00:11:01Z",
+      "age_days": 5.3,
+      "duration_min": 17.2,
+      "short": false,
+      "views": 1299,
+      "comments": 2,
+      "multiple": 1.07,
+      "views_per_day": 245,
+      "url": "https://www.youtube.com/watch?v=Jwc3JNo68xc",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "XvFDqZOR9Rk",
+      "title": "you're not growing your business. you're entertaining yourself with work.",
+      "published": "2026-12-11T19:24:39Z",
+      "age_days": 6.5,
+      "duration_min": 12.6,
+      "short": false,
+      "views": 939,
+      "comments": 2,
+      "multiple": 0.77,
+      "views_per_day": 144,
+      "url": "https://www.youtube.com/watch?v=XvFDqZOR9Rk",
+      "subs_ratio": 0.0
+     },
+     {
+      "id": "QasbVWf0r7g",
+      "title": "if you're growing a business, start working offline ASAP",
+      "published": "2026-12-10T00:37:59Z",
+      "age_days": 8.3,
+      "duration_min": 11.4,
+      "short": false,
+      "views": 1049,
+      "comments": 3,
+      "multiple": 0.86,
+      "views_per_day": 126,
+      "url": "https://www.youtube.com/watch?v=QasbVWf0r7g",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "qHVlRhK4p-g",
+      "title": "if you're a $10k+/mo founder who can't stop scrolling, watch this",
+      "published": "2026-12-09T02:42:07Z",
+      "age_days": 9.2,
+      "duration_min": 3.5,
+      "short": false,
+      "views": 1082,
+      "comments": 1,
+      "multiple": 0.89,
+      "views_per_day": 118,
+      "url": "https://www.youtube.com/watch?v=qHVlRhK4p-g",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "oUqARJGuJd8",
+      "title": "the guilt-free guide to disconnecting from screens (for entrepreneurs)",
+      "published": "2026-12-07T14:44:00Z",
+      "age_days": 10.7,
+      "duration_min": 13.2,
+      "short": false,
+      "views": 1561,
+      "comments": 2,
+      "multiple": 1.28,
+      "views_per_day": 146,
+      "url": "https://www.youtube.com/watch?v=oUqARJGuJd8",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "sMKL4GAVQ_8",
+      "title": "watch an entrepreneur dissolve distractions holding her business back | coaching with timofey",
+      "published": "2026-12-04T17:40:30Z",
+      "age_days": 13.5,
+      "duration_min": 23.0,
+      "short": false,
+      "views": 1183,
+      "comments": 2,
+      "multiple": 0.97,
+      "views_per_day": 88,
+      "url": "https://www.youtube.com/watch?v=sMKL4GAVQ_8",
+      "subs_ratio": 0.01
+     }
+    ]
+   },
+   {
+    "handle": "@chulde",
+    "title": "chulde",
+    "subs": 80300,
+    "median_views": 207296.5,
+    "fresh": [
+     {
+      "id": "DccHY4jluh4",
+      "title": "New Internet Villain",
+      "published": "2026-12-15T01:46:31Z",
+      "age_days": 3.2,
+      "duration_min": 8.3,
+      "short": false,
+      "views": 52025,
+      "comments": 85,
+      "multiple": 0.25,
+      "views_per_day": 16258,
+      "url": "https://www.youtube.com/watch?v=DccHY4jluh4",
+      "subs_ratio": 0.65
+     },
+     {
+      "id": "qO6mF8dyjKk",
+      "title": "The WORST Types of Teachers",
+      "published": "2026-12-09T23:30:18Z",
+      "age_days": 8.3,
+      "duration_min": 8.0,
+      "short": false,
+      "views": 134122,
+      "comments": 293,
+      "multiple": 0.65,
+      "views_per_day": 16159,
+      "url": "https://www.youtube.com/watch?v=qO6mF8dyjKk",
+      "subs_ratio": 1.67
+     },
+     {
+      "id": "LncpHasMq9g",
+      "title": "Why GEN Z LOVES the Nintendo DS",
+      "published": "2026-12-05T18:00:37Z",
+      "age_days": 12.5,
+      "duration_min": 6.5,
+      "short": false,
+      "views": 15476,
+      "comments": 41,
+      "multiple": 0.07,
+      "views_per_day": 1238,
+      "url": "https://www.youtube.com/watch?v=LncpHasMq9g",
+      "subs_ratio": 0.19
+     }
+    ]
+   },
+   {
+    "handle": "@mattdavella",
+    "title": "Matt D'Avella",
+    "subs": 4060000,
+    "median_views": 609364.5,
+    "fresh": []
+   },
+   {
+    "handle": "@jarrettmoore6458",
+    "title": "Jarrett Moore",
+    "subs": 103000,
+    "median_views": 314845,
+    "fresh": []
+   },
+   {
+    "handle": "@FinalSomow",
+    "title": "Final Somow",
+    "subs": 70800,
+    "median_views": 31362,
+    "fresh": []
+   },
+   {
+    "handle": "@voidedthoughts",
+    "title": "Voided Thoughts",
+    "subs": 99200,
+    "median_views": 22674.0,
+    "fresh": [
+     {
+      "id": "beBUS_gUmNg",
+      "title": "How to Drown a Witch",
+      "published": "2026-12-15T13:44:43Z",
+      "age_days": 2.7,
+      "duration_min": 13.4,
+      "short": false,
+      "views": 3273,
+      "comments": 6,
+      "multiple": 0.14,
+      "views_per_day": 1212,
+      "url": "https://www.youtube.com/watch?v=beBUS_gUmNg",
+      "subs_ratio": 0.03
+     }
+    ]
+   },
+   {
+    "handle": "@mikeyposada",
+    "title": "Mikey Posada",
+    "subs": 100000,
+    "median_views": 108440,
+    "fresh": [
+     {
+      "id": "uyUTzvFwM7k",
+      "title": "Discomfort is the price you pay for a fulfilling life",
+      "published": "2026-12-12T22:45:09Z",
+      "age_days": 5.3,
+      "duration_min": 30.0,
+      "short": false,
+      "views": 45129,
+      "comments": 43,
+      "multiple": 0.42,
+      "views_per_day": 8515,
+      "url": "https://www.youtube.com/watch?v=uyUTzvFwM7k",
+      "subs_ratio": 0.45
+     }
+    ]
+   },
+   {
+    "handle": "@Exurb1a",
+    "title": "exurb1a",
+    "subs": 2990000,
+    "median_views": 2100759.0,
+    "fresh": []
+   },
+   {
+    "handle": "@DamonCassidy",
+    "title": "Damon Cassidy",
+    "subs": 349000,
+    "median_views": 525710.0,
+    "fresh": [
+     {
+      "id": "dvdfU70Muso",
+      "title": "AI Hiring Has Completely BACKFIRED",
+      "published": "2026-12-16T02:22:06Z",
+      "age_days": 2.2,
+      "duration_min": 23.8,
+      "short": false,
+      "views": 1770886,
+      "comments": 2900,
+      "multiple": 3.37,
+      "views_per_day": 804948,
+      "url": "https://www.youtube.com/watch?v=dvdfU70Muso",
+      "subs_ratio": 5.07
+     }
+    ]
+   },
+   {
+    "handle": "@HorsesOnYT",
+    "title": "Horses ",
+    "subs": 1620000,
+    "median_views": 878110.5,
+    "fresh": [
+     {
+      "id": "a1rcPL52Skg",
+      "title": "COCAINE: One Hell of a Drug",
+      "published": "2026-12-16T18:17:10Z",
+      "age_days": 1.5,
+      "duration_min": 32.3,
+      "short": false,
+      "views": 629747,
+      "comments": 1209,
+      "multiple": 0.72,
+      "views_per_day": 419831,
+      "url": "https://www.youtube.com/watch?v=a1rcPL52Skg",
+      "subs_ratio": 0.39
+     }
+    ]
+   },
+   {
+    "handle": "@acceptingtheuniverse",
+    "title": "Accepting the Universe",
+    "subs": 295000,
+    "median_views": 26707.0,
+    "fresh": [
+     {
+      "id": "gEsUtv3ksYQ",
+      "title": "True selflessness is true selfishness",
+      "published": "2026-12-16T16:41:17Z",
+      "age_days": 1.6,
+      "duration_min": 7.9,
+      "short": false,
+      "views": 13500,
+      "comments": 12,
+      "multiple": 0.51,
+      "views_per_day": 8438,
+      "url": "https://www.youtube.com/watch?v=gEsUtv3ksYQ",
+      "subs_ratio": 0.05
+     },
+     {
+      "id": "V8GNUFabQi8",
+      "title": "Beauty cannot be touched by ugliness, actually",
+      "published": "2026-12-09T11:00:21Z",
+      "age_days": 8.8,
+      "duration_min": 103.4,
+      "short": false,
+      "views": 7446,
+      "comments": 34,
+      "multiple": 0.28,
+      "views_per_day": 846,
+      "url": "https://www.youtube.com/watch?v=V8GNUFabQi8",
+      "subs_ratio": 0.03
+     },
+     {
+      "id": "KMSzDjhOMeI",
+      "title": "You have already died before",
+      "published": "2026-12-06T19:10:20Z",
+      "age_days": 11.5,
+      "duration_min": 5.2,
+      "short": false,
+      "views": 16888,
+      "comments": 48,
+      "multiple": 0.63,
+      "views_per_day": 1469,
+      "url": "https://www.youtube.com/watch?v=KMSzDjhOMeI",
+      "subs_ratio": 0.06
+     }
+    ]
+   },
+   {
+    "handle": "@BeyondMediaAnalysis1",
+    "title": "Beyond Media",
+    "subs": 52200,
+    "median_views": 36282.0,
+    "fresh": []
+   },
+   {
+    "handle": "@odysseas__",
+    "title": "Odysseas",
+    "subs": 445000,
+    "median_views": 117700.5,
+    "fresh": []
+   },
+   {
+    "handle": "@robmulder",
+    "title": "Rob Mulder",
+    "subs": 111000,
+    "median_views": 6639.0,
+    "fresh": []
+   },
+   {
+    "handle": "@lofi.cinema",
+    "title": "Lofi Cinema",
+    "subs": 176000,
+    "median_views": 108868.0,
+    "fresh": []
+   },
+   {
+    "handle": "@AndrewPaul1",
+    "title": "Andrew",
+    "subs": 319000,
+    "median_views": 117183.0,
+    "fresh": []
+   },
+   {
+    "handle": "@JakPiggott",
+    "title": "Jak Piggott",
+    "subs": 2160000,
+    "median_views": 306000.0,
+    "fresh": []
+   },
+   {
+    "handle": "@malikpeace_",
+    "title": "Malik Peace",
+    "subs": 69500,
+    "median_views": 12563.5,
+    "fresh": []
+   },
+   {
+    "handle": "@TheMarketExit",
+    "title": "The Market Exit",
+    "subs": 197000,
+    "median_views": 139895.0,
+    "fresh": []
+   },
+   {
+    "handle": "@shotbywang",
+    "title": "eyes of leo",
+    "subs": 67400,
+    "median_views": 5311,
+    "fresh": []
+   },
+   {
+    "handle": "@Queen3369",
+    "title": "Queen",
+    "subs": 249000,
+    "median_views": 82033.0,
+    "fresh": [
+     {
+      "id": "NHuNkaKK4dY",
+      "title": "Vulnerability: An Antidote to Isolation",
+      "published": "2026-12-17T05:00:56Z",
+      "age_days": 1.1,
+      "duration_min": 40.0,
+      "short": false,
+      "views": 27787,
+      "comments": 75,
+      "multiple": 0.34,
+      "views_per_day": 25261,
+      "url": "https://www.youtube.com/watch?v=NHuNkaKK4dY",
+      "subs_ratio": 0.11
+     },
+     {
+      "id": "MGpQT-ZP8IQ",
+      "title": "Queen - Be Around [Official Audio]",
+      "published": "2026-12-15T16:39:34Z",
+      "age_days": 2.6,
+      "duration_min": 3.3,
+      "short": false,
+      "views": 3846,
+      "comments": 23,
+      "multiple": 0.05,
+      "views_per_day": 1479,
+      "url": "https://www.youtube.com/watch?v=MGpQT-ZP8IQ",
+      "subs_ratio": 0.02
+     }
+    ]
+   },
+   {
+    "handle": "@IAmMarkManson",
+    "title": "Mark Manson",
+    "subs": 3310000,
+    "median_views": null,
+    "fresh": [
+     {
+      "id": "mfc80S4SJlA",
+      "title": "Once You Understand This, Family Drama Makes Sense",
+      "published": "2026-12-16T09:00:04Z",
+      "age_days": 1.9,
+      "duration_min": 70.2,
+      "short": false,
+      "views": 28064,
+      "comments": 34,
+      "multiple": null,
+      "views_per_day": 14771,
+      "url": "https://www.youtube.com/watch?v=mfc80S4SJlA",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "jB1izcYGVUM",
+      "title": "Why Most Parenting Advice Is Brutally Wrong",
+      "published": "2026-12-09T09:00:40Z",
+      "age_days": 8.9,
+      "duration_min": 67.3,
+      "short": false,
+      "views": 34581,
+      "comments": 30,
+      "multiple": null,
+      "views_per_day": 3886,
+      "url": "https://www.youtube.com/watch?v=jB1izcYGVUM",
+      "subs_ratio": 0.01
+     },
+     {
+      "id": "rHyFrkaWspY",
+      "title": "It Took Me 20 Years to Learn What I'll Tell You in 12 Minutes",
+      "published": "2026-12-06T15:30:07Z",
+      "age_days": 11.6,
+      "duration_min": 12.5,
+      "short": false,
+      "views": 700081,
+      "comments": 539,
+      "multiple": null,
+      "views_per_day": 60352,
+      "url": "https://www.youtube.com/watch?v=rHyFrkaWspY",
+      "subs_ratio": 0.21
+     }
+    ]
+   },
+   {
+    "handle": "@tau__ross",
+    "title": "Ross",
+    "subs": 60600,
+    "median_views": 16389.5,
+    "fresh": []
+   },
+   {
+    "handle": "@blankrascal",
+    "title": "Blank Rascal",
+    "subs": 94200,
+    "median_views": 40300.0,
+    "fresh": []
+   },
+   {
+    "handle": "@riskambition",
+    "title": "riskambition",
+    "subs": 64400,
+    "median_views": 6456.0,
+    "fresh": []
+   },
+   {
+    "handle": "@julestheking",
+    "title": "Jules",
+    "subs": 49000,
+    "median_views": 304456,
+    "fresh": []
+   },
+   {
+    "handle": "@tysonliberto",
+    "title": "Tyson Liberto",
+    "subs": 360000,
+    "median_views": 38179.5,
+    "fresh": []
+   },
+   {
+    "handle": "@byjeffreysun",
+    "title": "Jeffrey Sun",
+    "subs": 44900,
+    "median_views": 18200.0,
+    "fresh": []
+   },
+   {
+    "handle": "@struthless",
+    "title": "struthless",
+    "subs": 1230000,
+    "median_views": 168701.0,
+    "fresh": [
+     {
+      "id": "jTOKygvRI8g",
+      "title": "I'm tired of pretending this is normal",
+      "published": "2026-12-17T17:31:28Z",
+      "age_days": 0.5,
+      "duration_min": 56.6,
+      "short": false,
+      "views": 58989,
+      "comments": 358,
+      "multiple": 0.35,
+      "views_per_day": 117978,
+      "url": "https://www.youtube.com/watch?v=jTOKygvRI8g",
+      "subs_ratio": 0.05
+     }
+    ]
+   },
+   {
+    "handle": "@PursuitofWonder",
+    "title": "Pursuit of Wonder",
+    "subs": 3530000,
+    "median_views": 307553.5,
+    "fresh": [
+     {
+      "id": "AGb0tziZUKY",
+      "title": "The Edge Effect - Why the Most Interesting People Live Between Two Worlds",
+      "published": "2026-12-16T17:04:01Z",
+      "age_days": 1.6,
+      "duration_min": 19.5,
+      "short": false,
+      "views": 191452,
+      "comments": 233,
+      "multiple": 0.62,
+      "views_per_day": 119658,
+      "url": "https://www.youtube.com/watch?v=AGb0tziZUKY",
+      "subs_ratio": 0.05
+     }
+    ]
+   },
+   {
+    "handle": "@unsolicitedadvice9198",
+    "title": "Unsolicited advice",
+    "subs": 1000000,
+    "median_views": 149515.5,
+    "fresh": [
+     {
+      "id": "8DwdPMuLb7M",
+      "title": "\"The Reading Crisis is real, and it's worse than you think\" | James Marriott",
+      "published": "2026-12-13T17:15:26Z",
+      "age_days": 4.6,
+      "duration_min": 118.1,
+      "short": false,
+      "views": 109667,
+      "comments": 368,
+      "multiple": 0.73,
+      "views_per_day": 23841,
+      "url": "https://www.youtube.com/watch?v=8DwdPMuLb7M",
+      "subs_ratio": 0.11
+     },
+     {
+      "id": "ZQI5nZX5suc",
+      "title": "The Greatest Book Ever Written | Dostoevsky's The Brothers Karamazov",
+      "published": "2026-12-05T17:00:30Z",
+      "age_days": 12.6,
+      "duration_min": 465.3,
+      "short": false,
+      "views": 203893,
+      "comments": 560,
+      "multiple": 1.36,
+      "views_per_day": 16182,
+      "url": "https://www.youtube.com/watch?v=ZQI5nZX5suc",
+      "subs_ratio": 0.2
+     }
+    ]
+   },
+   {
+    "handle": "@hamzashaabann",
+    "title": "Hamza Shaaban",
+    "subs": 7160,
+    "median_views": 24085,
+    "fresh": []
+   },
+   {
+    "handle": "@ImDanjo",
+    "title": "imdanjo",
+    "subs": 59800,
+    "median_views": 36698.5,
+    "fresh": [
+     {
+      "id": "dSpV02kEmzM",
+      "title": "The Fear of Losing Yourself",
+      "published": "2026-12-09T09:53:33Z",
+      "age_days": 8.9,
+      "duration_min": 10.9,
+      "short": false,
+      "views": 22866,
+      "comments": 48,
+      "multiple": 0.62,
+      "views_per_day": 2569,
+      "url": "https://www.youtube.com/watch?v=dSpV02kEmzM",
+      "subs_ratio": 0.38
+     }
+    ]
+   },
+   {
+    "handle": "@JakeFrew",
+    "title": "Jake Frew",
+    "subs": 356000,
+    "median_views": 52159.5,
+    "fresh": []
+   },
+   {
+    "handle": "@Thynksee",
+    "title": "Thynksee",
+    "subs": 141000,
+    "median_views": 1601.5,
+    "fresh": []
+   },
+   {
+    "handle": "@AskShimon",
+    "title": "Shimon Davis",
+    "subs": 790000,
+    "median_views": 24088.5,
+    "fresh": [
+     {
+      "id": "w1qxl4gODzM",
+      "title": "Dating in 2026 feels like a CIA experiment ",
+      "published": "2026-12-09T14:12:53Z",
+      "age_days": 8.7,
+      "duration_min": 15.0,
+      "short": false,
+      "views": 16106,
+      "comments": 58,
+      "multiple": 0.67,
+      "views_per_day": 1851,
+      "url": "https://www.youtube.com/watch?v=w1qxl4gODzM",
+      "subs_ratio": 0.02
+     },
+     {
+      "id": "-TxCwep_mZQ",
+      "title": "Start Now and Thank Yourself in January",
+      "published": "2026-12-05T15:07:28Z",
+      "age_days": 12.6,
+      "duration_min": 4.2,
+      "short": false,
+      "views": 17116,
+      "comments": 30,
+      "multiple": 0.71,
+      "views_per_day": 1358,
+      "url": "https://www.youtube.com/watch?v=-TxCwep_mZQ",
+      "subs_ratio": 0.02
+     }
+    ]
+   },
+   {
+    "handle": "@kenny.bender",
+    "title": "Kenny Bender",
+    "subs": 245000,
+    "median_views": 21948.0,
+    "fresh": []
+   },
+   {
+    "handle": "@DanZakaria",
+    "title": "Dan Zakaria",
+    "subs": 186000,
+    "median_views": 37448.0,
+    "fresh": [
+     {
+      "id": "L5rlNN0y48w",
+      "title": "How to manage time SO WELL people think you have 50 hours in a day",
+      "published": "2026-12-15T14:19:45Z",
+      "age_days": 2.7,
+      "duration_min": 15.2,
+      "short": false,
+      "views": 42855,
+      "comments": 38,
+      "multiple": 1.14,
+      "views_per_day": 15872,
+      "url": "https://www.youtube.com/watch?v=L5rlNN0y48w",
+      "subs_ratio": 0.23
+     },
+     {
+      "id": "PDyvgi5NPK4",
+      "title": "Become Disgustingly Obsessed With Your Life",
+      "published": "2026-12-11T17:25:33Z",
+      "age_days": 6.6,
+      "duration_min": 13.6,
+      "short": false,
+      "views": 184177,
+      "comments": 67,
+      "multiple": 4.92,
+      "views_per_day": 27906,
+      "url": "https://www.youtube.com/watch?v=PDyvgi5NPK4",
+      "subs_ratio": 0.99
+     },
+     {
+      "id": "EeT1SLEBIaY",
+      "title": "writing down your goals is the cheat code to success",
+      "published": "2026-12-08T19:14:07Z",
+      "age_days": 9.5,
+      "duration_min": 14.0,
+      "short": false,
+      "views": 13075,
+      "comments": 13,
+      "multiple": 0.35,
+      "views_per_day": 1376,
+      "url": "https://www.youtube.com/watch?v=EeT1SLEBIaY",
+      "subs_ratio": 0.07
+     },
+     {
+      "id": "xtByXeLO6X0",
+      "title": "Psycho-Cybernetics (by Maxwell Maltz) Summary - How To Unlock The Power Of Your Mind",
+      "published": "2026-12-04T14:58:18Z",
+      "age_days": 13.7,
+      "duration_min": 10.2,
+      "short": false,
+      "views": 18909,
+      "comments": 27,
+      "multiple": 0.5,
+      "views_per_day": 1380,
+      "url": "https://www.youtube.com/watch?v=xtByXeLO6X0",
+      "subs_ratio": 0.1
+     }
+    ]
+   },
+   {
+    "handle": "@hbomberguy",
+    "title": "hbomberguy",
+    "subs": 1890000,
+    "median_views": 2815631.0,
+    "fresh": []
+   },
+   {
+    "handle": "@Firstatlas",
+    "title": "Atlas",
+    "subs": 49700,
+    "median_views": 5599.0,
+    "fresh": []
+   },
+   {
+    "handle": "@InnuendoStudios",
+    "title": "Innuendo Studios",
+    "subs": 545000,
+    "median_views": 253156.5,
+    "fresh": [
+     {
+      "id": "Z10ZBad2Su0",
+      "title": "THE UNMETHOD",
+      "published": "2026-12-10T17:19:07Z",
+      "age_days": 7.6,
+      "duration_min": 38.7,
+      "short": false,
+      "views": 92091,
+      "comments": 185,
+      "multiple": 0.36,
+      "views_per_day": 12117,
+      "url": "https://www.youtube.com/watch?v=Z10ZBad2Su0",
+      "subs_ratio": 0.17
+     }
+    ]
+   },
+   {
+    "handle": "@TheTemporalNomad",
+    "title": "The Temporal Nomad",
+    "subs": 104000,
+    "median_views": 28288.5,
+    "fresh": [
+     {
+      "id": "b3W1e1IpPsk",
+      "title": "Game Theory: The Strategy That Beat the Most Calculating Minds",
+      "published": "2026-12-14T09:58:17Z",
+      "age_days": 3.9,
+      "duration_min": 42.9,
+      "short": false,
+      "views": 7069,
+      "comments": 18,
+      "multiple": 0.25,
+      "views_per_day": 1813,
+      "url": "https://www.youtube.com/watch?v=b3W1e1IpPsk",
+      "subs_ratio": 0.07
+     },
+     {
+      "id": "GPnjsaiIgcc",
+      "title": "Where Does Our Sense of Self Come From? One of the World's Leading Neuroscientists Explains",
+      "published": "2026-12-07T09:58:32Z",
+      "age_days": 10.9,
+      "duration_min": 32.9,
+      "short": false,
+      "views": 12010,
+      "comments": 34,
+      "multiple": 0.42,
+      "views_per_day": 1102,
+      "url": "https://www.youtube.com/watch?v=GPnjsaiIgcc",
+      "subs_ratio": 0.12
+     }
+    ]
+   }
+  ],
+  "errors": [
+   "@Ronxhall: HTTP Error 404: Not Found"
+  ]
+ },
+ "reddit": {
+  "top": [],
+  "all_count": 0,
+  "errors": [
+   "GenZ: HTTP Error 403: Blocked / rss: HTTP Error 404: Not Found",
+   "Zoomers: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "lonely: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "MaleLoneliness: HTTP Error 403: Blocked / rss: HTTP Error 404: Not Found",
+   "ForeverAlone: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "dating_advice: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "datingoverthirty: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "Tinder: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "AskMen: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "AskWomen: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "PurplePillDebate: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "looksmaxxing: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "selfimprovement: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "getdisciplined: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "nosurf: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "NoFap: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "pornfree: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "StopGaming: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "decidingtobebetter: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "antiwork: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "WorkReform: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "overemployed: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "hikikomori: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "NEET: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "OutOfTheLoop: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "InternetCulture: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "TikTokCringe: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "philosophy: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "Existentialism: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "aiwars: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "ChatGPT: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "singularity: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "China_irl: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "japanlife: HTTP Error 403: Blocked / rss: HTTP Error 429: Too Many Requests",
+   "korea: HTTP Error 403: Blocked / rss: HTTP Error 404: Not Found"
+  ]
+ },
+ "essays": {
+  "items": [
+   {
+    "feed": "https://www.421.news/en/rss",
+    "title": "The Visions of Dune: The Novel That Left Its Mark on Science Fiction",
+    "url": "https://www.421.news/en/dune-novel-movie/",
+    "date": "2026-12-17T11:04:50+00:00",
+    "summary": "From Herbert to Villeneuve, by way of Jodorowsky and Lynch: the story of the novel that foresaw the age of false messiahs and ecological crisis.",
+    "thumb": "data/thumbs/essay-https-www-421-news-en-dune-novel-movie.png"
+   },
+   {
+    "feed": "https://www.421.news/en/rss",
+    "title": "Magic and Lost Media: Twenty Years After the Ningunismo Tragedy",
+    "url": "https://www.421.news/en/ningunismo-tragedy-twenty-years/",
+    "date": "2026-12-16T11:03:33+00:00",
+    "summary": "Four young people died in a tunnel in Belgrano in 2006. Twenty years later, an archive and a magical abbey keep ningunismo alive.",
+    "thumb": "data/thumbs/essay-https-www-421-news-en-ningunismo-tragedy-twenty-years.png"
+   },
+   {
+    "feed": "https://www.421.news/en/rss",
+    "title": "GTA VI and the New American Dream",
+    "url": "https://www.421.news/en/gta-vi-american-dream/",
+    "date": "2026-12-15T18:01:24+00:00",
+    "summary": "GTA VI is breaking records, but its biggest surprises are in the details: a couple, a kid, and the building of the new American dream.",
+    "thumb": "data/thumbs/essay-https-www-421-news-en-gta-vi-american-dream.jpg"
+   },
+   {
+    "feed": "https://www.421.news/en/rss",
+    "title": "From The Flintstones to The Matrix: Our Fictions of the Past and the Future",
+    "url": "https://www.421.news/en/fictions-past-future-matrix/",
+    "date": "2026-12-15T11:01:47+00:00",
+    "summary": "Every time we imagine the past or the future, what we're really talking about is the anxieties and dreams of today.",
+    "thumb": "data/thumbs/essay-https-www-421-news-en-fictions-past-future-matrix.jpg"
+   },
+   {
+    "feed": "https://default.blog/feed",
+    "title": "I Am Begging Psychs to Ask About Their Patients’ Internet History",
+    "url": "https://default.blog/p/i-am-begging-psychs-to-ask-about",
+    "date": "2026-12-15T19:40:50+00:00",
+    "summary": "an outtake from my Spectator column",
+    "thumb": "data/thumbs/essay-https-default-blog-p-i-am-begging-psychs-to-ask-about.jpg"
+   },
+   {
+    "feed": "https://www.theintrinsicperspective.com/feed",
+    "title": "Why I changed my mind about tutoring",
+    "url": "https://www.theintrinsicperspective.com/p/why-i-changed-my-mind-about-tutoring",
+    "date": "2026-12-17T14:43:31+00:00",
+    "summary": "Told via Alpha school vs. one of the best public schools in the country",
+    "thumb": "data/thumbs/essay-rinsicperspective-com-p-why-i-changed-my-mind-about-tutoring.jpg"
+   },
+   {
+    "feed": "https://www.honest-broker.com/feed",
+    "title": "My 16 Favorite Online Articles of 2026",
+    "url": "https://www.honest-broker.com/p/my-16-favorite-online-articles-of",
+    "date": "2026-12-17T22:14:52+00:00",
+    "summary": "The best longform writing of the year",
+    "thumb": "data/thumbs/essay-ps-www-honest-broker-com-p-my-16-favorite-online-articles-of.jpg"
+   },
+   {
+    "feed": "https://aeon.co/feed.rss",
+    "title": "The search for dark matter",
+    "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+    "date": "2026-12-17T11:01:00+00:00",
+    "summary": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is   - by Aeon Video    Watch on Aeon",
+    "thumb": "data/thumbs/essay-ery-particle-hidden-black-holes-five-theories-of-dark-matter.jpg"
+   },
+   {
+    "feed": "https://aeon.co/feed.rss",
+    "title": "The afterlife of certainty",
+    "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+    "date": "2026-12-17T11:00:00+00:00",
+    "summary": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why?   - by Henrick Karoliszyn    Read on Aeon",
+    "thumb": "data/thumbs/essay-says-how-the-heavens-gate-cult-survived-its-own-mass-suicide.jpg"
+   },
+   {
+    "feed": "https://aeon.co/feed.rss",
+    "title": "Plato’s ship of state",
+    "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
+    "date": "2026-12-16T11:01:00+00:00",
+    "summary": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar?   - by Aeon Video    Watch on Aeon",
+    "thumb": "data/thumbs/essay-y-plato-believed-charisma-would-steer-democracy-into-tyranny.jpg"
+   },
+   {
+    "feed": "https://aeon.co/feed.rss",
+    "title": "Structural limits",
+    "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+    "date": "2026-12-15T11:00:00+00:00",
+    "summary": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds   - by Gregor Greslehner    Read on Aeon",
+    "thumb": "data/thumbs/essay-essays-ai-is-a-good-scientific-tool-no-more-but-also-no-less.jpg"
+   },
+   {
+    "feed": "https://psyche.co/feed",
+    "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+    "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+    "date": "2026-12-17T11:00:00+00:00",
+    "summary": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled   - by Ben Lovett    Read on Psyche",
+    "thumb": "data/thumbs/essay-eas-the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up.jpg"
+   },
+   {
+    "feed": "https://psyche.co/feed",
+    "title": "How to become dirtbag rich",
+    "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+    "date": "2026-12-16T11:00:00+00:00",
+    "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth   - by Blake Boles    Read on Psyche",
+    "thumb": "data/thumbs/essay-https-psyche-co-guides-how-to-become-dirtbag-rich.jpg"
+   },
+   {
+    "feed": "https://psyche.co/feed",
+    "title": "Why catharsis isn’t the answer to anger",
+    "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+    "date": "2026-12-16T11:00:00+00:00",
+    "summary": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach   - by Amy Arthur    Read on Psyche",
+    "thumb": "data/thumbs/essay-notes-to-self-why-punching-and-ranting-wont-help-your-anger.jpg"
+   },
+   {
+    "feed": "https://psyche.co/feed",
+    "title": "I think about birds",
+    "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
+    "date": "2026-12-15T11:01:00+00:00",
+    "summary": "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone   - Directed by Johanna Gustin    Watch on Psyche",
+    "thumb": "data/thumbs/essay-hat-do-the-manosphere-and-birds-say-about-the-nature-of-love.jpg"
+   },
+   {
+    "feed": "https://psyche.co/feed",
+    "title": "Horseback spirituality",
+    "url": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
+    "date": "2026-12-15T11:00:00+00:00",
+    "summary": "What Jazz, my sweet English cob, taught me about the joy of devotion   - by Mariam Ansar    Read on Psyche",
+    "thumb": "data/thumbs/essay-how-horse-riding-opened-me-up-to-a-new-form-of-spirituality.jpg"
+   },
+   {
+    "feed": "https://www.noemamag.com/feed/",
+    "title": "The End Of Empathy",
+    "url": "https://www.noemamag.com/the-end-of-empathy",
+    "date": "2026-12-17T15:40:01+00:00",
+    "summary": "The post  The End Of Empathy  appeared first on  NOEMA .",
+    "thumb": "data/thumbs/essay-https-www-noemamag-com-the-end-of-empathy.jpg"
+   },
+   {
+    "feed": "https://www.noemamag.com/feed/",
+    "title": "Don’t Draft Me Into The War On Cancer",
+    "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
+    "date": "2026-12-16T17:25:11+00:00",
+    "summary": "The post  Don’t Draft Me Into The War On Cancer  appeared first on  NOEMA .",
+    "thumb": "data/thumbs/essay-https-www-noemamag-com-dont-draft-me-into-the-war-on-cancer.jpg"
+   },
+   {
+    "feed": "https://thepointmag.com/feed/",
+    "title": "System Breakdown",
+    "url": "https://thepointmag.com/criticism/system-breakdown/",
+    "date": "2026-12-16T14:00:30+00:00",
+    "summary": "Twenty-five years on, we might celebrate this shift in Franzen’s career while mourning the loss of the systems novel more generally. \n The post  System Breakdown  appeared first on  The Point Magazine .",
+    "thumb": "data/thumbs/essay-https-thepointmag-com-criticism-system-breakdown.jpg"
+   },
+   {
+    "feed": "https://www.platformer.news/rss/",
+    "title": "7 predictions for 2027",
+    "url": "https://www.platformer.news/7-predictions-for-2027/",
+    "date": "2026-12-18T01:22:44+00:00",
+    "summary": "PLUS: What I got right and wrong about 2026",
+    "thumb": "data/thumbs/essay-https-www-platformer-news-7-predictions-for-2027.jpg"
+   },
+   {
+    "feed": "https://www.platformer.news/rss/",
+    "title": "OpenAI's Skydive feels like the future",
+    "url": "https://www.platformer.news/openais-skydive-feels-like-the-future/",
+    "date": "2026-12-16T01:45:46+00:00",
+    "summary": "PLUS: Gemini adds an agent",
+    "thumb": "data/thumbs/essay-s-www-platformer-news-openais-skydive-feels-like-the-future.png"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "Emily Maitlis: two-tier feminist",
+    "url": "https://unherd.com/2026/12/emily-maitlis-two-tier-feminist/?edition=us",
+    "date": "2026-12-18T00:04:10+00:00",
+    "summary": "Her Epstein obsession exposes a double standard",
+    "thumb": "data/thumbs/essay-nherd-com-2026-12-emily-maitlis-two-tier-feminist-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "Burnham’s plan is 10 years too late",
+    "url": "https://unherd.com/2026/12/andys-plan-is-10-years-too-late/?edition=us",
+    "date": "2026-12-18T00:03:55+00:00",
+    "summary": "His manifesto is all furcoat, no knickers",
+    "thumb": "data/thumbs/essay-nherd-com-2026-12-andys-plan-is-10-years-too-late-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "How France lost its soul",
+    "url": "https://unherd.com/2026/12/how-france-lost-its-soul/?edition=us",
+    "date": "2026-12-18T00:02:13+00:00",
+    "summary": "Extremists will decide the Republic’s fate",
+    "thumb": "data/thumbs/essay-https-unherd-com-2026-12-how-france-lost-its-soul-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "Christopher Rodriguez needed a dad",
+    "url": "https://unherd.com/2026/12/christopher-rodriguez-needed-a-dad/?edition=us",
+    "date": "2026-12-18T00:00:36+00:00",
+    "summary": "Fatherlessness is the common denominator in youth crime",
+    "thumb": "data/thumbs/essay-rd-com-2026-12-christopher-rodriguez-needed-a-dad-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "The Great Feminization myth",
+    "url": "https://unherd.com/2026/12/the-great-feminisation-myth/?edition=us",
+    "date": "2026-12-17T00:04:07+00:00",
+    "summary": "Blame lawyers, not the Longhouse",
+    "thumb": "data/thumbs/essay-ps-unherd-com-2026-12-the-great-feminisation-myth-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "Anthropic’s political time bomb",
+    "url": "https://unherd.com/2026/12/anthropics-political-time-bomb/?edition=us",
+    "date": "2026-12-17T00:03:44+00:00",
+    "summary": "The bourgeoisie is imperiled",
+    "thumb": "data/thumbs/essay-unherd-com-2026-12-anthropics-political-time-bomb-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "Why Marco Rubio is inevitable",
+    "url": "https://unherd.com/2026/12/why-marco-rubio-is-inevitable/?edition=us",
+    "date": "2026-12-17T00:00:58+00:00",
+    "summary": "His quiet effectiveness meets the populist moment",
+    "thumb": "data/thumbs/essay-unherd-com-2026-12-why-marco-rubio-is-inevitable-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "Gen Z will never be emo",
+    "url": "https://unherd.com/2026/12/why-gen-z-will-never-be-emo/?edition=us",
+    "date": "2026-12-17T00:00:38+00:00",
+    "summary": "Modern subcultures are all aesthetics",
+    "thumb": "data/thumbs/essay-ps-unherd-com-2026-12-why-gen-z-will-never-be-emo-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "Fraudsters are corrupting academia",
+    "url": "https://unherd.com/2026/12/how-to-spot-an-academic-fraud/?edition=us",
+    "date": "2026-12-16T00:03:50+00:00",
+    "summary": "Arday was just the beginning",
+    "thumb": "data/thumbs/essay-unherd-com-2026-12-how-to-spot-an-academic-fraud-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "Consent laws misunderstand desire",
+    "url": "https://unherd.com/2026/12/consent-laws-misunderstand-desire/?edition=us",
+    "date": "2026-12-16T00:03:02+00:00",
+    "summary": "We are as hypocritical as the Victorians",
+    "thumb": "data/thumbs/essay-erd-com-2026-12-consent-laws-misunderstand-desire-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "The false promise of universal income",
+    "url": "https://unherd.com/2026/12/the-false-promise-of-universal-income/?edition=us",
+    "date": "2026-12-16T00:01:40+00:00",
+    "summary": "Our AI barons won’t give in without a fight",
+    "thumb": "data/thumbs/essay-com-2026-12-the-false-promise-of-universal-income-edition-us.jpg"
+   },
+   {
+    "feed": "https://unherd.com/feed/",
+    "title": "In defense of girls’ schools",
+    "url": "https://unherd.com/2026/12/in-defence-of-girls-schools/?edition=us",
+    "date": "2026-12-16T00:01:28+00:00",
+    "summary": "Co-ed is torture for awkward teens",
+    "thumb": "data/thumbs/essay-ps-unherd-com-2026-12-in-defence-of-girls-schools-edition-us.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "EXCLUSIVE: Elizabeth Holmes Says She Has New Evidence Proving Her Innocence",
+    "url": "https://www.thefp.com/p/exclusive-elizabeth-holmes-says-she",
+    "date": "2026-12-18T01:51:37+00:00",
+    "summary": "The Theranos founder and convicted fraudster claims in a new federal filing that she discovered 17.9 terabytes of data proving the blood-testing technology actually worked, reports Frannie Block.",
+    "thumb": "data/thumbs/essay-https-www-thefp-com-p-exclusive-elizabeth-holmes-says-she.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Niall Ferguson: The Colonization of Europe",
+    "url": "https://www.thefp.com/p/niall-ferguson-the-colonization-of-europe",
+    "date": "2026-12-17T21:33:31+00:00",
+    "summary": "I was criticized in 2004 for warning that Muslim immigration and Europe&#8217;s declining birth rate could transform the continent. Now that transformation is well underway, writes Niall Ferguson.",
+    "thumb": "data/thumbs/essay-ps-www-thefp-com-p-niall-ferguson-the-colonization-of-europe.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Why Trump Fired His No. 2 Diplomat at the UN",
+    "url": "https://www.thefp.com/p/why-trump-fired-his-no-2-diplomat-united-nations-trump",
+    "date": "2026-12-17T20:43:03+00:00",
+    "summary": "The firing of the former TV host on Wednesday showed yet again that media savvy is no substitute for the managerial and technical experience demanded by many senior Trump administration jobs, writes Audrey Fahlberg.",
+    "thumb": "data/thumbs/essay-com-p-why-trump-fired-his-no-2-diplomat-united-nations-trump.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Ross Douthat: The AI Builders Losing Faith in the Future",
+    "url": "https://www.thefp.com/p/ross-douthat-the-ai-builders-losing-faith-tech-business",
+    "date": "2026-12-17T18:00:22+00:00",
+    "summary": "On my recent trip to Silicon Valley, I met a new tribe of AI pessimists. They&#8217;re not doomers, but they are very worried about humanity in the age of superintelligence, writes Ross Douthat.",
+    "thumb": "data/thumbs/essay-om-p-ross-douthat-the-ai-builders-losing-faith-tech-business.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Tough Love: I’m Scared to Try IVF Again",
+    "url": "https://www.thefp.com/p/tough-love-im-scared-to-try-ivf-again-abigail-shrier",
+    "date": "2026-12-17T16:01:46+00:00",
+    "summary": "&#8216;The emotional toll that engaging with anything related to infertility takes on me is immense,&#8217; writes a 39-year-old mother. &#8216;But I want my daughter to have a sibling.&#8217; Abigail Shrier responds.",
+    "thumb": "data/thumbs/essay-p-com-p-tough-love-im-scared-to-try-ivf-again-abigail-shrier.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Is It Over for Nvidia? Plus. . .",
+    "url": "https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more",
+    "date": "2026-12-17T11:01:25+00:00",
+    "summary": "In today&#8217;s Front Page, Joe Nocera says Nvidia is in big trouble. A Fight Club over daylight saving time. Jed Rubenfeld on why Minnesota&#8217;s murder case against a Border Patrol agent could collapse. And more.",
+    "thumb": "data/thumbs/essay-is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Is It Over for Nvidia?",
+    "url": "https://www.thefp.com/p/is-it-over-for-nvidia-jensen-huang-scandal-china",
+    "date": "2026-12-17T03:48:13+00:00",
+    "summary": "As the Jensen Huang scandal rolls on, the company is bending under the weight of its own desperate financial maneuvers, writes Joe Nocera.",
+    "thumb": "data/thumbs/essay-thefp-com-p-is-it-over-for-nvidia-jensen-huang-scandal-china.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Fight Club: Stop All the Clock Changes?",
+    "url": "https://www.thefp.com/p/fight-club-stop-all-the-clock-changes-daylight-savings",
+    "date": "2026-12-17T03:43:14+00:00",
+    "summary": "Congress is debating making daylight saving time year-round. Should we trade brighter mornings for longer evenings? Two Free Press editors thrash it out.",
+    "thumb": "data/thumbs/essay-com-p-fight-club-stop-all-the-clock-changes-daylight-savings.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "The Case Against Alex Pretti’s Killer Is Weaker Than It Looks",
+    "url": "https://www.thefp.com/p/the-case-against-alex-prettis-killer-is-weaker-than-it-looks",
+    "date": "2026-12-17T02:54:58+00:00",
+    "summary": "Many will see the case as putting the Trump administration on trial for its aggressive deportation policies. But legally, it turns on one particular encounter, and there the evidence falls short, writes Jed Rubenfeld.",
+    "thumb": "data/thumbs/essay-the-case-against-alex-prettis-killer-is-weaker-than-it-looks.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Luigi Mangione’s Forgotten Victim",
+    "url": "https://www.thefp.com/p/the-man-luigi-mangione-killed",
+    "date": "2026-12-16T21:47:29+00:00",
+    "summary": "In death, Brian Thompson became an avatar for the greed of the healthcare industry while his killer became a cult hero. The caricature could not be further from the truth, reports Vicky Ward.",
+    "thumb": "data/thumbs/essay-https-www-thefp-com-p-the-man-luigi-mangione-killed.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "The Blue-Collar New Yorkers Who’ve Had Enough. Plus. . .",
+    "url": "https://www.thefp.com/p/the-blue-collar-new-yorkers-whove",
+    "date": "2026-12-16T11:02:10+00:00",
+    "summary": "In today&#8217;s Front Page, Noah Bernstein speaks to the woman behind the &#8220;Justice for Jacky Liang&#8221; protests. Olivia Reingold reports from the prostitution center of New York. Alex Berenson unpacks the competing narratives about alcohol. Coleman Hughes on what would make him believe in God. And more.",
+    "thumb": "data/thumbs/essay-https-www-thefp-com-p-the-blue-collar-new-yorkers-whove.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "New York Has a Prostitution Problem",
+    "url": "https://www.thefp.com/p/new-york-has-a-prostitution-problem-olivia-reingold",
+    "date": "2026-12-16T02:08:25+00:00",
+    "summary": "Zohran Mamdani once pushed to decriminalize &#8220;sex work.&#8221; That&#8217;s one reason why Queens residents doubt his determination to root out prostitution in one of the world&#8217;s most diverse neighborhoods, writes Olivia Reingold.",
+    "thumb": "data/thumbs/essay-fp-com-p-new-york-has-a-prostitution-problem-olivia-reingold.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "How Bad Is Drinking for You, Really?",
+    "url": "https://www.thefp.com/p/how-bad-is-drinking-for-you-really",
+    "date": "2026-12-16T02:04:59+00:00",
+    "summary": "With contradictory studies, scientific reviews, and news stories about alcohol continuing to pile up, what&#8217;s a good drinker to do? asks Alex Berenson.",
+    "thumb": "data/thumbs/essay-https-www-thefp-com-p-how-bad-is-drinking-for-you-really.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "How a Tough-on-Crime Immigrant Demanded ‘Justice for Jacky’",
+    "url": "https://www.thefp.com/p/how-a-tough-on-crime-immigrant-demanded",
+    "date": "2026-12-16T01:25:40+00:00",
+    "summary": "Susan Zhuang has lost her voice screaming at Zohran Mamdani and other leaders to make New York City safer following last month&#8217;s brutal killing of Jacky Liang, writes Noah Bernstein.",
+    "thumb": "data/thumbs/essay-ttps-www-thefp-com-p-how-a-tough-on-crime-immigrant-demanded.jpg"
+   },
+   {
+    "feed": "https://www.thefp.com/feed",
+    "title": "Supersonic Air Travel Is So Back",
+    "url": "https://www.thefp.com/p/supersonic-air-travel-is-so-back",
+    "date": "2026-12-16T01:02:41+00:00",
+    "summary": "Congress just lifted a 1973 ban on supersonic flight. Boom CEO Blake Scholl explains why this will revolutionize air travel, and how we may soon be able to get cross-country in three and a half hours, writes Josh Code.",
+    "thumb": "data/thumbs/essay-https-www-thefp-com-p-supersonic-air-travel-is-so-back.jpg"
+   }
+  ],
+  "errors": [
+   "https://embedded.substack.com/feed: HTTP Error 403: Forbidden",
+   "https://afterschool.substack.com/feed: HTTP Error 403: Forbidden",
+   "https://theconvivialsociety.substack.com/feed: HTTP Error 403: Forbidden",
+   "https://freddiedeboer.substack.com/feed: HTTP Error 403: Forbidden",
+   "https://kyla.substack.com/feed: HTTP Error 403: Forbidden",
+   "https://thelouiszhao.substack.com/feed: HTTP Error 403: Forbidden"
+  ]
+ }
+}
