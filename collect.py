@@ -1,5 +1,5 @@
 """Сборщик радара «Свежего».
-Раз в день: YouTube-аутлаеры по каналам, топ Reddit по сабреддитам, свежие эссе из RSS.
+Раз в день: YouTube-аутлаеры по каналам, прорывы по всему YouTube (discover), топ Reddit, свежие эссе из RSS.
 Результат: data/latest.json и data/YYYY-MM-DD.json.
 """
 import datetime as dt
@@ -8,13 +8,16 @@ import os
 import re
 import statistics
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
 KEY = os.environ.get("YOUTUBE_API_KEY", "")
 NOW = dt.datetime.now(dt.timezone.utc)
-UA = "fresh-radar/0.1 (personal trend research)"
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+UA_PLAIN = "fresh-radar/0.1 (personal trend research)"
 
 OUTLIER_X = 5          # порог: во сколько раз выше медианы канала
 WINDOW_DAYS = 14       # окно свежих роликов
@@ -26,9 +29,18 @@ MIN_VIEWS = 5000       # нижний порог, чтобы крошечные 
 
 
 def get(url, headers=None, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    base = {"User-Agent": UA, "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9,ru;q=0.8"}
+    req = urllib.request.Request(url, headers={**base, **(headers or {})})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429) and "googleapis" not in url:
+            # второй заход с «честным» UA — некоторые сайты режут как раз браузерный
+            req = urllib.request.Request(url, headers={"User-Agent": UA_PLAIN, **(headers or {})})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        raise
 
 
 def yt(endpoint, **params):
@@ -117,6 +129,156 @@ def youtube():
     # сначала ролики, обогнавшие подписчиков канала (чем сильнее, тем выше), потом по кратности медианы
     outliers.sort(key=lambda v: (v["priority"], v["subs_ratio"] or 0, v.get("multiple") or 0), reverse=True)
     return {"outliers": outliers, "channels": out, "errors": errors}
+
+
+# ---- прорывы по всему YouTube (discover) -------------------------------------
+DISCOVER_DAYS = 14          # окно публикации
+DISCOVER_MIN_VIEWS = 100_000
+DISCOVER_MAX_SUBS = 500_000
+DISCOVER_SUBS_X = 2.0       # просмотры ≥ 2× подписчиков
+DISCOVER_MIN_MIN = 4        # длиннее 4 минут
+DISCOVER_MEDIAN_TOP = 60    # для скольких лучших считать медиану канала
+BAD_CATEGORIES = {"10", "17", "20", "25"}   # музыка, спорт, игры, новости/политика
+
+DISCOVER_QUERIES = [
+    # en
+    ("video essay", "en"), ("gen z", "en"), ("why nobody talks about", "en"),
+    ("loneliness epidemic", "en"), ("modern dating", "en"), ("self improvement is a lie", "en"),
+    ("dopamine", "en"), ("porn addiction", "en"), ("doomscrolling", "en"),
+    ("phone addiction", "en"), ("AI is changing society", "en"), ("the internet is dying", "en"),
+    ("subculture", "en"), ("why everyone is", "en"), ("looksmaxxing", "en"),
+    ("nobody wants to work anymore", "en"), ("burnout", "en"), ("therapy speak", "en"),
+    ("hustle culture", "en"), ("attention economy", "en"), ("friendship recession", "en"),
+    ("why men", "en"), ("why women", "en"), ("masculinity crisis", "en"),
+    ("the death of", "en"), ("the problem with", "en"), ("we are all", "en"),
+    ("you are not", "en"), ("why i quit", "en"), ("social media is", "en"),
+    ("gambling", "en"), ("alcohol", "en"), ("quitting", "en"), ("beauty standards", "en"),
+    ("brain rot", "en"), ("algorithm", "en"), ("chatgpt relationships", "en"),
+    # ru
+    ("видеоэссе", "ru"), ("зумеры", "ru"), ("почему никто не говорит", "ru"),
+    ("одиночество", "ru"), ("отношения мужчин и женщин", "ru"), ("саморазвитие обман", "ru"),
+    ("дофамин", "ru"), ("зависимость", "ru"), ("думскроллинг", "ru"), ("нейросети общество", "ru"),
+    ("поколение", "ru"), ("почему все", "ru"), ("выгорание работа", "ru"), ("субкультура", "ru"),
+    ("интернет культура", "ru"), ("психология", "ru"), ("внешность", "ru"), ("лукмаксинг", "ru"),
+    ("смысл жизни", "ru"), ("мужчины", "ru"), ("женщины", "ru"), ("соцсети", "ru"),
+]
+
+
+def _chunks(xs, n=50):
+    for i in range(0, len(xs), n):
+        yield xs[i:i + n]
+
+
+def _channel_median(uploads_playlist):
+    """Медиана просмотров длинных роликов канала старше недели (как в youtube())."""
+    pl = yt("playlistItems", part="contentDetails", playlistId=uploads_playlist, maxResults=50)
+    ids = [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+    if not ids:
+        return None
+    vs = yt("videos", part="statistics,contentDetails,snippet", id=",".join(ids[:50]))
+    base = []
+    for v in vs.get("items", []):
+        pub = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
+        age = (NOW - pub).total_seconds() / 86400
+        if iso_dur(v["contentDetails"].get("duration")) > SHORT_SEC and age >= MIN_AGE_DAYS:
+            base.append(int(v["statistics"].get("viewCount", 0)))
+    base = base[:BASELINE_N]
+    return statistics.median(base) if len(base) >= 5 else None
+
+
+def discover():
+    """Прорывы по всему YouTube: маленький канал (≤500K), ролик за 14 дней набрал ≥100K
+    и ≥2× подписчиков, длиннее 4 минут, не музыка/спорт/игры/новости."""
+    if not KEY:
+        return {"error": "нет YOUTUBE_API_KEY"}
+    since = (NOW - dt.timedelta(days=DISCOVER_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    found, errors, queries_done = {}, [], 0
+    for q, lang in DISCOVER_QUERIES:
+        try:
+            r = yt("search", part="id", q=q, type="video", order="viewCount",
+                   publishedAfter=since, maxResults=50, relevanceLanguage=lang,
+                   safeSearch="none")
+            for it in r.get("items", []):
+                vid = it["id"].get("videoId")
+                if vid:
+                    found.setdefault(vid, set()).add(q)
+            queries_done += 1
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"search {q!r}: {e}")
+            if "quota" in str(e).lower():
+                break
+        time.sleep(0.1)
+    videos = {}
+    for ids in _chunks(list(found)):
+        try:
+            vs = yt("videos", part="snippet,statistics,contentDetails", id=",".join(ids))
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"videos: {e}")
+            continue
+        for v in vs.get("items", []):
+            dur = iso_dur(v["contentDetails"].get("duration"))
+            views = int(v["statistics"].get("viewCount", 0))
+            cat = v["snippet"].get("categoryId", "")
+            if views < DISCOVER_MIN_VIEWS or dur < DISCOVER_MIN_MIN * 60 or cat in BAD_CATEGORIES:
+                continue
+            pub = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
+            videos[v["id"]] = {
+                "id": v["id"],
+                "title": v["snippet"]["title"],
+                "channel_id": v["snippet"]["channelId"],
+                "channel": v["snippet"]["channelTitle"],
+                "published": v["snippet"]["publishedAt"],
+                "age_days": round((NOW - pub).total_seconds() / 86400, 1),
+                "duration_min": round(dur / 60, 1),
+                "views": views,
+                "comments": int(v["statistics"].get("commentCount", 0) or 0),
+                "category": cat,
+                "lang": v["snippet"].get("defaultAudioLanguage") or v["snippet"].get("defaultLanguage"),
+                "queries": sorted(found.get(v["id"], [])),
+                "url": f"https://www.youtube.com/watch?v={v['id']}",
+            }
+    channels = {}
+    for ids in _chunks(sorted({v["channel_id"] for v in videos.values()})):
+        try:
+            cs = yt("channels", part="snippet,statistics,contentDetails", id=",".join(ids))
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"channels: {e}")
+            continue
+        for c in cs.get("items", []):
+            channels[c["id"]] = {
+                "subs": int(c["statistics"].get("subscriberCount", 0) or 0),
+                "handle": c["snippet"].get("customUrl"),
+                "country": c["snippet"].get("country"),
+                "videos_total": int(c["statistics"].get("videoCount", 0) or 0),
+                "uploads": c["contentDetails"]["relatedPlaylists"]["uploads"],
+            }
+    breakouts = []
+    for v in videos.values():
+        c = channels.get(v["channel_id"])
+        if not c or not c["subs"] or c["subs"] > DISCOVER_MAX_SUBS:
+            continue
+        ratio = round(v["views"] / c["subs"], 2)
+        if ratio < DISCOVER_SUBS_X:
+            continue
+        breakouts.append({**v, "subs": c["subs"], "handle": c["handle"], "country": c["country"],
+                          "channel_videos": c["videos_total"], "subs_ratio": ratio,
+                          "views_per_day": round(v["views"] / max(v["age_days"], 0.5))})
+    breakouts.sort(key=lambda b: b["subs_ratio"], reverse=True)
+    for b in breakouts[:DISCOVER_MEDIAN_TOP]:
+        try:
+            med = _channel_median(channels[b["channel_id"]]["uploads"])
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"median {b['channel']}: {e}")
+            med = None
+        b["median_views"] = med
+        b["multiple"] = round(b["views"] / med, 2) if med else None
+        time.sleep(0.05)
+    return {"breakouts": breakouts, "queries_done": queries_done,
+            "queries_total": len(DISCOVER_QUERIES), "candidates": len(videos),
+            "settings": {"days": DISCOVER_DAYS, "min_views": DISCOVER_MIN_VIEWS,
+                         "max_subs": DISCOVER_MAX_SUBS, "subs_x": DISCOVER_SUBS_X,
+                         "min_minutes": DISCOVER_MIN_MIN},
+            "errors": errors}
 
 
 def reddit():
@@ -213,7 +375,7 @@ def og_image(page_url):
 
 
 def thumbs(data):
-    for o in data["youtube"].get("outliers", []):
+    for o in data["youtube"].get("outliers", []) + data.get("discover", {}).get("breakouts", []):
         vid = o["id"]
         o["thumb"] = (save_thumb(f"https://i.ytimg.com/vi/{vid}/hq720.jpg", f"yt-{vid}")
                       or save_thumb(f"https://i.ytimg.com/vi/{vid}/mqdefault.jpg", f"yt-{vid}"))
@@ -228,14 +390,22 @@ def main():
     data = {"generated_at": NOW.isoformat(), "settings": {
         "outlier_x": OUTLIER_X, "window_days": WINDOW_DAYS},
         "youtube": youtube(), "reddit": reddit(), "essays": essays()}
+    try:
+        data["discover"] = discover()
+    except Exception as e:  # noqa: BLE001
+        data["discover"] = {"breakouts": [], "errors": [f"discover упал: {e}"]}
     thumbs(data)
     os.makedirs("data", exist_ok=True)
     for p in ("data/latest.json", f"data/{NOW.date()}.json"):
         with open(p, "w", encoding="utf-8") as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)
     y = data["youtube"]
+    d = data.get("discover", {})
     print("outliers:", len(y.get("outliers", [])), "| yt errors:", len(y.get("errors", [])),
-          "| reddit:", data["reddit"]["all_count"], "| essays:", len(data["essays"]["items"]))
+          "| breakouts:", len(d.get("breakouts", [])), "of", d.get("candidates"),
+          "| discover errors:", len(d.get("errors", [])),
+          "| reddit:", data["reddit"]["all_count"], "| essays:", len(data["essays"]["items"]),
+          "| essay errors:", len(data["essays"]["errors"]))
 
 
 if __name__ == "__main__":
